@@ -15,3 +15,10 @@ PS C:\Users\2000209445\Desktop\Fintel_v6> git switch --track -c fintel-v6-local 
 fatal: cannot set up tracking information; starting point 'origin/fintel-v6-local' is not a branch
 PS C:\Users\2000209445\Desktop\Fintel_v6> 
 
+
+git switch -c fintel-v6-local FETCH_HEAD
+
+git branch --set-upstream-to=origin/fintel-v6-local fintel-v6-local
+
+
+git branch -vv
