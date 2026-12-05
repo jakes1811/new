@@ -1,19 +1,18 @@
-git fetch origin refs/heads/fintel-v6-local:refs/remotes/origin/fintel-v6-local
 
-git switch --track -c fintel-v6-local origin/fintel-v6-local
+# 1. Configure Git to track all remote branches
+git config --replace-all remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"
 
+# 2. Fetch all branches from GitHub
+git fetch origin
 
-git branch
-
-git status
-
-PS C:\Users\2000209445\Desktop\Fintel_v6> git switch -c fintel-v6-local FETCH_HEAD
-Switched to a new branch 'fintel-v6-local'
-PS C:\Users\2000209445\Desktop\Fintel_v6> git branch --set-upstream-to=origin/fintel-v6-local fintel-v6-local
-fatal: cannot set up tracking information; starting point 'origin/fintel-v6-local' is not a branch
-git switch -c fintel-v6-local FETCH_HEAD
-
+# 3. Set upstream tracking for the local branch
 git branch --set-upstream-to=origin/fintel-v6-local fintel-v6-local
 
+# 4. Verify current branch
+git branch
 
-git branch -vv
+# 5. Check synchronization status
+git status
+
+# 6. Pull latest local branch changes
+git pull
