@@ -1,3 +1,4 @@
+(venv) C:\Users\2000209445\Downloads\Final_Pipeline-fintel-pipeline-v3\news_bronze>
 (venv) C:\Users\2000209445\Downloads\Final_Pipeline-fintel-pipeline-v3\news_bronze>python -m producers.news.news_producer
 C:\Users\2000209445\Downloads\Final_Pipeline-fintel-pipeline-v3\news_bronze\producers\news\news_producer.py:38: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
   self.kafka = NewsKafkaPublisher()
@@ -22,18 +23,73 @@ No pending articles.
 MODE: INCREMENTAL SEARCH
 
 [FINTEL] Incremental multi-source search; freshness limit: 30 minutes
-[RSS SOURCE OK] Mint Markets: 35 candidates
-[RSS SOURCE OK] CNBC-TV18 Business: 200 candidates
-[RSS SOURCE OK] CNBC-TV18 Markets: 200 candidates
-[RSS SOURCE OK] The Hindu BusinessLine: 60 candidates
-[RSS SOURCE OK] Economic Times Markets: 50 candidates
+\n[RSS TIMESTAMP INSPECTION] Mint Markets | showing up to 10 entries
+[ARTICLE TIME 1] title='Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial' | published_raw='Sat, 05 Dec 2026 20:58:35 +0530' | updated_raw='Sat, 05 Dec 2026 20:58:35 +0530' | published_utc=2026-12-05T15:28:35+00:00 | age_minutes=254.5
+[ARTICLE TIME 2] title='Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached' | published_raw='Sat, 05 Dec 2026 20:28:24 +0530' | updated_raw='Sat, 05 Dec 2026 20:28:24 +0530' | published_utc=2026-12-05T14:58:24+00:00 | age_minutes=284.7
+[ARTICLE TIME 3] title='Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,00' | published_raw='Sat, 05 Dec 2026 19:42:55 +0530' | updated_raw='Sat, 05 Dec 2026 19:42:55 +0530' | published_utc=2026-12-05T14:12:55+00:00 | age_minutes=330.2
+[ARTICLE TIME 4] title='Gold price prediction 2027: Can MCX gold rate in India reclaim  ₹1.50 lakh or fall towards  ₹1 lakh?' | published_raw='Sat, 05 Dec 2026 18:49:08 +0530' | updated_raw='Sat, 05 Dec 2026 18:49:08 +0530' | published_utc=2026-12-05T13:19:08+00:00 | age_minutes=383.9
+[ARTICLE TIME 5] title='Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover' | published_raw='Sat, 05 Dec 2026 18:22:53 +0530' | updated_raw='Sat, 05 Dec 2026 18:22:53 +0530' | published_utc=2026-12-05T12:52:53+00:00 | age_minutes=410.2
+[ARTICLE TIME 6] title='Best stocks to buy: TCS, Axis Bank, Hindustan Unilever by Sumeet Bagadia | Target, stop-loss, Nifty,' | published_raw='Sat, 05 Dec 2026 17:27:36 +0530' | updated_raw='Sat, 05 Dec 2026 17:27:36 +0530' | published_utc=2026-12-05T11:57:36+00:00 | age_minutes=465.5
+[ARTICLE TIME 7] title='Jio Platforms share price target: Jefferies, Morgan Stanley: Mukesh Ambani stock gets buy calls, up ' | published_raw='Sat, 05 Dec 2026 16:10:07 +0530' | updated_raw='Sat, 05 Dec 2026 16:10:07 +0530' | published_utc=2026-12-05T10:40:07+00:00 | age_minutes=543.0
+[ARTICLE TIME 8] title='Kerala gold rate today: Sovereign price jumps  ₹3,560 to  ₹96,800' | published_raw='Sat, 05 Dec 2026 16:02:12 +0530' | updated_raw='Sat, 05 Dec 2026 16:02:12 +0530' | published_utc=2026-12-05T10:32:12+00:00 | age_minutes=550.9
+[ARTICLE TIME 9] title='₹0.42 to  ₹85.67: Multibagger penny stock turns  ₹1 lakh into  ₹2.04 crore in 5 years' | published_raw='Sat, 05 Dec 2026 15:38:58 +0530' | updated_raw='Sat, 05 Dec 2026 15:38:58 +0530' | published_utc=2026-12-05T10:08:58+00:00 | age_minutes=574.1
+[ARTICLE TIME 10] title='Gold price forecast: FXEmpire sees potential rally towards  ₹1.45 lakh/10 grams as bullion reclaims ' | published_raw='Sat, 05 Dec 2026 14:55:57 +0530' | updated_raw='Sat, 05 Dec 2026 14:55:57 +0530' | published_utc=2026-12-05T09:25:57+00:00 | age_minutes=617.1
+[RSS SOURCE OK] Mint Markets: 35 candidates | fresh=0 older_than_limit=35 missing_or_unparseable=0 future_timestamp=0
+\n[RSS TIMESTAMP INSPECTION] CNBC-TV18 Business | showing up to 10 entries
+[ARTICLE TIME 1] title='Tata Sons battle: FM urges Parsi elders and corporate leaders to step in' | published_raw='Sat, 5 Dec 2026 15:53:29 +0530' | updated_raw='Sat, 5 Dec 2026 15:53:29 +0530' | published_utc=2026-12-05T10:23:29+00:00 | age_minutes=559.6
+[ARTICLE TIME 2] title="Nvidia misses SEC deadline for quarterly report as it probes Jensen Huang's affairs" | published_raw='Sat, 5 Dec 2026 08:18:13 +0530' | updated_raw='Sat, 5 Dec 2026 08:18:13 +0530' | published_utc=2026-12-05T02:48:13+00:00 | age_minutes=1014.9
+[ARTICLE TIME 3] title="'Combat is not a Chinese product': Sajjan Jindal defends JSW's China links" | published_raw='Fri, 4 Dec 2026 23:18:00 +0530' | updated_raw='Fri, 4 Dec 2026 23:18:00 +0530' | published_utc=2026-12-04T17:48:00+00:00 | age_minutes=1555.1
+[ARTICLE TIME 4] title='Top Stories: RBI’s jumbo rate hike, Tata Sons’ IPO plans, SpiceJet on life support and more' | published_raw='Fri, 4 Dec 2026 22:00:30 +0530' | updated_raw='Fri, 4 Dec 2026 22:00:30 +0530' | published_utc=2026-12-04T16:30:30+00:00 | age_minutes=1632.6
+[ARTICLE TIME 5] title="RBI’s rate hike, foreign investor tax relief, Tata Sons IPO and SpiceJet's cash crisis: Top stories" | published_raw='Fri, 4 Dec 2026 21:46:55 +0530' | updated_raw='Fri, 4 Dec 2026 21:46:55 +0530' | published_utc=2026-12-04T16:16:55+00:00 | age_minutes=1646.2
+[ARTICLE TIME 6] title='Centre asks SpiceJet to keep flights grounded for another week: Sources' | published_raw='Fri, 4 Dec 2026 21:35:22 +0530' | updated_raw='Fri, 4 Dec 2026 21:35:22 +0530' | published_utc=2026-12-04T16:05:22+00:00 | age_minutes=1657.7
+[ARTICLE TIME 7] title="How India's tax treaty reforms can strengthen investor confidence" | published_raw='Sat, 5 Dec 2026 10:59:17 +0530' | updated_raw='Sat, 5 Dec 2026 10:59:17 +0530' | published_utc=2026-12-05T05:29:17+00:00 | age_minutes=853.8
+[ARTICLE TIME 8] title='Saatvik Green Energy wins 200 MW solar module order as it looks to lift margins' | published_raw='Fri, 4 Dec 2026 20:26:19 +0530' | updated_raw='Fri, 4 Dec 2026 20:26:19 +0530' | published_utc=2026-12-04T14:56:19+00:00 | age_minutes=1726.8
+[ARTICLE TIME 9] title='CBI files chargesheet against Jet Airways, Naresh Goyal in ₹4,085 crore bank fraud case' | published_raw='Fri, 4 Dec 2026 20:02:44 +0530' | updated_raw='Fri, 4 Dec 2026 20:02:44 +0530' | published_utc=2026-12-04T14:32:44+00:00 | age_minutes=1750.4
+[ARTICLE TIME 10] title='Flipkart seeks RBI nod to transfer NBFC licence to PhonePe' | published_raw='Fri, 4 Dec 2026 19:51:50 +0530' | updated_raw='Fri, 4 Dec 2026 19:51:50 +0530' | published_utc=2026-12-04T14:21:50+00:00 | age_minutes=1761.3
+[RSS SOURCE OK] CNBC-TV18 Business: 200 candidates | fresh=0 older_than_limit=200 missing_or_unparseable=0 future_timestamp=0
+\n[RSS TIMESTAMP INSPECTION] CNBC-TV18 Markets | showing up to 10 entries
+[ARTICLE TIME 1] title='Indian Oil clears ₹16,649 crore investment in four projects, including green ammonia plant' | published_raw='Sat, 5 Dec 2026 19:27:19 +0530' | updated_raw='Sat, 5 Dec 2026 19:27:19 +0530' | published_utc=2026-12-05T13:57:19+00:00 | age_minutes=345.8
+[ARTICLE TIME 2] title='Markets Espresso: Warren Buffett, Jensen Huang, and the anatomy of respect' | published_raw='Sat, 5 Dec 2026 11:00:25 +0530' | updated_raw='Sat, 5 Dec 2026 11:00:25 +0530' | published_utc=2026-12-05T05:30:25+00:00 | age_minutes=852.7
+[ARTICLE TIME 3] title='Dow Jones falls 400 points, Nasdaq dragged by 8% fall in Nvidia as AI sell-off resumes' | published_raw='Sat, 5 Dec 2026 07:47:50 +0530' | updated_raw='Sat, 5 Dec 2026 07:47:50 +0530' | published_utc=2026-12-05T02:17:50+00:00 | age_minutes=1045.3
+[ARTICLE TIME 4] title="From banks to metal recycling: Rahul Arora's top sectoral bets for 2027" | published_raw='Sat, 5 Dec 2026 00:04:54 +0530' | updated_raw='Sat, 5 Dec 2026 00:04:54 +0530' | published_utc=2026-12-04T18:34:54+00:00 | age_minutes=1508.2
+[ARTICLE TIME 5] title="Oracle's borrowing costs hit record highs as OpenAI exposure raises investor concerns" | published_raw='Fri, 4 Dec 2026 23:55:16 +0530' | updated_raw='Fri, 4 Dec 2026 23:55:16 +0530' | published_utc=2026-12-04T18:25:16+00:00 | age_minutes=1517.9
+[ARTICLE TIME 6] title='Nvidia loses $330 billion in market value after report on delayed 10-Q filing' | published_raw='Fri, 4 Dec 2026 22:07:42 +0530' | updated_raw='Fri, 4 Dec 2026 22:07:42 +0530' | published_utc=2026-12-04T16:37:42+00:00 | age_minutes=1625.4
+[ARTICLE TIME 7] title='Centre asks SpiceJet to keep flights grounded for another week: Sources' | published_raw='Fri, 4 Dec 2026 21:35:22 +0530' | updated_raw='Fri, 4 Dec 2026 21:35:22 +0530' | published_utc=2026-12-04T16:05:22+00:00 | age_minutes=1657.8
+[ARTICLE TIME 8] title='US stock market today: S&P 500 falls 1%, Nasdaq slides 2% as AI stock sell-off deepens' | published_raw='Fri, 4 Dec 2026 21:22:39 +0530' | updated_raw='Fri, 4 Dec 2026 21:22:39 +0530' | published_utc=2026-12-04T15:52:39+00:00 | age_minutes=1670.5
+[ARTICLE TIME 9] title='SEBI court summons Avadhut Sathe Trading Academy, director over alleged non-compliance with interim ' | published_raw='Fri, 4 Dec 2026 20:56:50 +0530' | updated_raw='Fri, 4 Dec 2026 20:56:50 +0530' | published_utc=2026-12-04T15:26:50+00:00 | age_minutes=1696.3
+[ARTICLE TIME 10] title='Economists see Fed hiking twice more over coming months' | published_raw='Fri, 4 Dec 2026 20:48:08 +0530' | updated_raw='Fri, 4 Dec 2026 20:48:08 +0530' | published_utc=2026-12-04T15:18:08+00:00 | age_minutes=1705.0
+[RSS SOURCE OK] CNBC-TV18 Markets: 200 candidates | fresh=0 older_than_limit=200 missing_or_unparseable=0 future_timestamp=0
+\n[RSS TIMESTAMP INSPECTION] The Hindu BusinessLine | showing up to 10 entries
+[ARTICLE TIME 1] title='US Market Outlook: Indices are turning down again' | published_raw='Sat, 05 Dec 2026 21:51:43 +0530' | updated_raw='Sat, 05 Dec 2026 21:51:43 +0530' | published_utc=2026-12-05T16:21:43+00:00 | age_minutes=201.5
+[ARTICLE TIME 2] title='Tech Query: Indian Renewable Energy Development Agency (IREDA), HFCL, Rashi Peripherals, RailTel Cor' | published_raw='Sat, 05 Dec 2026 21:50:42 +0530' | updated_raw='Sat, 05 Dec 2026 21:50:42 +0530' | published_utc=2026-12-05T16:20:42+00:00 | age_minutes=202.5
+[ARTICLE TIME 3] title='Index Outlook: Uptrend holds' | published_raw='Sat, 05 Dec 2026 21:49:16 +0530' | updated_raw='Sat, 05 Dec 2026 21:49:16 +0530' | published_utc=2026-12-05T16:19:16+00:00 | age_minutes=203.9
+[ARTICLE TIME 4] title='Crude Check:\xa0Sideways trend may persist' | published_raw='Sat, 05 Dec 2026 21:48:16 +0530' | updated_raw='Sat, 05 Dec 2026 21:48:16 +0530' | published_utc=2026-12-05T16:18:16+00:00 | age_minutes=204.9
+[ARTICLE TIME 5] title='Bullion Cues: Recovery gathers pace' | published_raw='Sat, 05 Dec 2026 21:48:12 +0530' | updated_raw='Sat, 05 Dec 2026 21:48:12 +0530' | published_utc=2026-12-05T16:18:12+00:00 | age_minutes=205.0
+[ARTICLE TIME 6] title='Bank of India Flexi Cap Fund: Making the most of flexibility' | published_raw='Sat, 05 Dec 2026 21:39:23 +0530' | updated_raw='Sat, 05 Dec 2026 21:39:23 +0530' | published_utc=2026-12-05T16:09:23+00:00 | age_minutes=213.8
+[ARTICLE TIME 7] title='Today’s Gold Rate: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur' | published_raw='Sat, 05 Dec 2026 13:38:04 +0530' | updated_raw='Sat, 05 Dec 2026 13:38:04 +0530' | published_utc=2026-12-05T08:08:04+00:00 | age_minutes=695.1
+[ARTICLE TIME 8] title='Today’s Gold Rate: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru' | published_raw='Sat, 05 Dec 2026 13:37:58 +0530' | updated_raw='Sat, 05 Dec 2026 13:37:58 +0530' | published_utc=2026-12-05T08:07:58+00:00 | age_minutes=695.2
+[ARTICLE TIME 9] title='Nvidia slides after OpenAI fears, slow 10-Q add to anxiety' | published_raw='Sat, 05 Dec 2026 11:26:45 +0530' | updated_raw='Sat, 05 Dec 2026 11:26:45 +0530' | published_utc=2026-12-05T05:56:45+00:00 | age_minutes=826.4
+[ARTICLE TIME 10] title='Banks shrug off RBI’s 50 bps hike, lead market recovery' | published_raw='Fri, 04 Dec 2026 22:07:16 +0530' | updated_raw='Fri, 04 Dec 2026 22:07:16 +0530' | published_utc=2026-12-04T16:37:16+00:00 | age_minutes=1625.9
+[RSS SOURCE OK] The Hindu BusinessLine: 60 candidates | fresh=0 older_than_limit=60 missing_or_unparseable=0 future_timestamp=0
+\n[RSS TIMESTAMP INSPECTION] Economic Times Markets | showing up to 10 entries
+[ARTICLE TIME 1] title='Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions' | published_raw='Sat, 05 Dec 2026 17:05:02 +0530' | updated_raw='Sat, 05 Dec 2026 17:05:02 +0530' | published_utc=2026-12-05T11:35:02+00:00 | age_minutes=488.2
+[ARTICLE TIME 2] title="Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026" | published_raw='Sat, 05 Dec 2026 15:04:37 +0530' | updated_raw='Sat, 05 Dec 2026 15:04:37 +0530' | published_utc=2026-12-05T09:34:37+00:00 | age_minutes=608.6
+[ARTICLE TIME 3] title='Concurrent Gainers: 4 stocks gain for 5 days in a row' | published_raw='Sat, 05 Dec 2026 13:04:33 +0530' | updated_raw='Sat, 05 Dec 2026 13:04:33 +0530' | published_utc=2026-12-05T07:34:33+00:00 | age_minutes=728.7
+[ARTICLE TIME 4] title='Coal India and Infosys among 5 stocks with highest dividend yield. Check details' | published_raw='Sat, 05 Dec 2026 12:57:14 +0530' | updated_raw='Sat, 05 Dec 2026 12:57:14 +0530' | published_utc=2026-12-05T07:27:14+00:00 | age_minutes=736.0
+[ARTICLE TIME 5] title='Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%' | published_raw='Sat, 05 Dec 2026 11:37:39 +0530' | updated_raw='Sat, 05 Dec 2026 11:37:39 +0530' | published_utc=2026-12-05T06:07:39+00:00 | age_minutes=815.6
+[ARTICLE TIME 6] title='Natural gas remains range-bound despite seasonal demand surge' | published_raw='Sat, 05 Dec 2026 11:32:27 +0530' | updated_raw='Sat, 05 Dec 2026 11:32:27 +0530' | published_utc=2026-12-05T06:02:27+00:00 | age_minutes=820.8
+[ARTICLE TIME 7] title='LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with' | published_raw='Sat, 05 Dec 2026 10:59:46 +0530' | updated_raw='Sat, 05 Dec 2026 10:59:46 +0530' | published_utc=2026-12-05T05:29:46+00:00 | age_minutes=853.5
+[ARTICLE TIME 8] title='In the wreckage of crypto, a warning for Wall Street’s tech boom' | published_raw='Sat, 05 Dec 2026 10:37:39 +0530' | updated_raw='Sat, 05 Dec 2026 10:37:39 +0530' | published_utc=2026-12-05T05:07:39+00:00 | age_minutes=875.6
+[ARTICLE TIME 9] title='Wall Street’s 23-hour trading shift: What it means for investors and the risks ahead' | published_raw='Sat, 05 Dec 2026 10:15:41 +0530' | updated_raw='Sat, 05 Dec 2026 10:15:41 +0530' | published_utc=2026-12-05T04:45:41+00:00 | age_minutes=897.5
+[ARTICLE TIME 10] title="Sebi's new CAS rules kick in December 7: Here's what F&amp;O traders should know" | published_raw='Sat, 05 Dec 2026 10:04:46 +0530' | updated_raw='Sat, 05 Dec 2026 10:04:46 +0530' | published_utc=2026-12-05T04:34:46+00:00 | age_minutes=908.5
+[RSS SOURCE OK] Economic Times Markets: 50 candidates | fresh=0 older_than_limit=50 missing_or_unparseable=0 future_timestamp=0
 [RSS FRESHNESS] fresh_candidates=0 stale_or_missing_timestamp=545
 [ARTICLE FILTER DIAGNOSTICS] stale_or_missing_timestamp=0 | duplicate_url=0 | no_company_match=0 | checkpoint_old=0 | financial_filter_rejected=0
 [FALLBACK] No qualifying direct-feed articles; trying one shared Google News query
 [GOOGLE FALLBACK OK] candidates=100 (single shared query)
 [ARTICLE FILTER DIAGNOSTICS] stale_or_missing_timestamp=100 | duplicate_url=0 | no_company_match=0 | checkpoint_old=0 | financial_filter_rejected=0
 [INCREMENTAL SUMMARY] sources_ok=5 qualifying_new_articles=0 companies_checked=13
-[TIMER END] RSS News Search | Duration: 12.677s | Status: success
+[TIMER END] RSS News Search | Duration: 12.803s | Status: success
 
 ========== SEARCH RESULTS ==========
 Articles selected: 0
@@ -53,7 +109,7 @@ Successful companies: 13
 [NO NEW NEWS] SUNPHARMA | Checkpoint updated.
 [NO NEW NEWS] TATASTEEL | Checkpoint updated.
 [NO NEW NEWS] TCS | Checkpoint updated.
-[TIMER END] Article Processing and Publishing | Duration: 0.206s | Status: success
+[TIMER END] Article Processing and Publishing | Duration: 0.145s | Status: success
 
 [TIMER START] State Summary and Metrics Reporting
 
@@ -77,11 +133,12 @@ COALINDIA: BEML Share Surges to a Fresh 52-Week High of ₹2,444 After Securing 
 BAJFINANCE: Bajaj Finance approves $5 billion Euro MTN programme for offshore debt - scanx.trade
 =======================================
 
-[TIMER END] State Summary and Metrics Reporting | Duration: 0.014s | Status: success
+[TIMER END] State Summary and Metrics Reporting | Duration: 0.011s | Status: success
 
 ========== FINTEL NEWS METRICS ==========
-Uptime: 12.91s
+Uptime: 12.97s
 =========================================
 
 
 ========== INGESTION CYCLE COMPLETED ==========
+
