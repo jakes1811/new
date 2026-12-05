@@ -85,3 +85,81 @@ Uptime: 82.13s
 
 
 ========== INGESTION CYCLE COMPLETED ==========
+
+==========================================================================================
+                 FINTEL NEWS INGESTION CYCLE
+==========================================================================================
+
+[TIMER START] Buffer Replay
+
+========== BUFFER REPLAY ==========
+No pending articles.
+[TIMER END] Buffer Replay | Duration: 0.001s | Status: success
+
+[TIMER START] RSS News Search
+
+MODE: INCREMENTAL SEARCH
+
+[FINTEL] Incremental multi-source search; freshness limit: 30 minutes
+[RSS SOURCE OK] Mint Markets: 35 candidates
+[RSS SOURCE FAILED] Mint Companies: 404 Client Error: Not Found for url: https://www.livemint.com/rss/companiesRSS
+[RSS SOURCE FAILED] Business Standard Markets: 403 Client Error: Forbidden for url: https://www.business-standard.com/rss/markets-106.rss
+[RSS SOURCE FAILED] Business Standard Companies: 403 Client Error: Forbidden for url: https://www.business-standard.com/rss/companies-101.rss
+[RSS SOURCE OK] CNBC-TV18 Business: 200 candidates
+[RSS SOURCE OK] CNBC-TV18 Markets: 200 candidates
+[RSS SOURCE OK] The Hindu BusinessLine: 60 candidates
+[RSS SOURCE FAILED] Financial Express: 410 Client Error: Gone for url: https://www.financialexpress.com/feed/
+[RSS SOURCE OK] Economic Times Markets: 50 candidates
+[INCREMENTAL SUMMARY] sources_ok=5 qualifying_new_articles=0 companies_checked=13
+[TIMER END] RSS News Search | Duration: 83.260s | Status: success
+
+========== SEARCH RESULTS ==========
+Articles selected: 0
+Successful companies: 13
+
+[TIMER START] Article Processing and Publishing
+[NO NEW NEWS] RELIANCE | Checkpoint updated.
+[NO NEW NEWS] TCS | Checkpoint updated.
+[NO NEW NEWS] INFY | Checkpoint updated.
+[NO NEW NEWS] HDFCBANK | Checkpoint updated.
+[NO NEW NEWS] ICICIBANK | Checkpoint updated.
+[NO NEW NEWS] TATASTEEL | Checkpoint updated.
+[NO NEW NEWS] SBIN | Checkpoint updated.
+[NO NEW NEWS] ITC | Checkpoint updated.
+[NO NEW NEWS] SUNPHARMA | Checkpoint updated.
+[NO NEW NEWS] BHARTIARTL | Checkpoint updated.
+[NO NEW NEWS] ADANIENT | Checkpoint updated.
+[NO NEW NEWS] COALINDIA | Checkpoint updated.
+[NO NEW NEWS] BAJFINANCE | Checkpoint updated.
+[TIMER END] Article Processing and Publishing | Duration: 0.181s | Status: success
+
+[TIMER START] State Summary and Metrics Reporting
+
+========== FINTEL NEWS STATE ==========
+Companies with checkpoints : 13
+Companies with latest news : 13
+
+Latest stored news:
+RELIANCE: Reliance Industries receives ₹1.40 crore GST penalty in Jamnagar - scanx.trade
+TCS: Tata Consultancy Services (NSE: TCS) Price Target 2026: Consensus, Q2 FY27 Drivers and Risks - Kalkine India
+INFY: Infosys Q4 FY26 Results: Audited Financials, Net Profit ₹8,509 Crore, Revenue ₹46,402 Crore - scanx.trade
+HDFCBANK: News18 concludes four-city Rising Bharat Summit in partnership with HDFC Bank - BMI
+ICICIBANK: ICICI Bank, Kotak Favoured For Lower LDRs As Deposit Costs Rise, Says Goldman Sachs | Check Target Prices - NDTV Profit
+TATASTEEL: Tata Steel Share Price Target at Rs 180: Axis Securities - TopNews
+SBIN: ICICI Bank, RIL, SBI: Jefferies Names 10 Stocks To Buy As India Defies A 20-Year Earnings Trend - NDTV Profit
+ITC: Frontline Corporation Ltd inks logistics agreement with ITC Ltd - EquityBulls
+SUNPHARMA: Sun Pharmaceutical Industries Limited lifts EBITDA margin to 30.3% - Multibagg AI
+BHARTIARTL: Bharti Airtel pays ₹2.2 lakh penalty to DoT Karnataka over verification norms - scanx.trade
+ADANIENT: Adani Enterprises Unit AAHL Secures ₹2,790 Crore As Total Fundraising Reaches USD 1.35 Billion - Sahi
+COALINDIA: BEML Share Surges to a Fresh 52-Week High of ₹2,444 After Securing ₹320 Crore Order From Coal India - Kotak Neo
+BAJFINANCE: Bajaj Finance approves $5 billion Euro MTN programme for offshore debt - scanx.trade
+=======================================
+
+[TIMER END] State Summary and Metrics Reporting | Duration: 0.013s | Status: success
+
+========== FINTEL NEWS METRICS ==========
+Uptime: 465.73s
+=========================================
+
+
+========== INGESTION CYCLE COMPLETED ==========
