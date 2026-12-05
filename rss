@@ -1,0 +1,14 @@
+"""Validated RSS source registry. Disabled endpoints are retained for reference."""
+RSS_FEEDS = [
+    {"source": "Mint Markets", "method": "rss", "url": "https://www.livemint.com/rss/markets", "enabled": True},
+    {"source": "Mint Companies", "method": "rss", "url": "https://www.livemint.com/rss/companiesRSS", "enabled": False},
+    {"source": "Business Standard Markets", "method": "rss", "url": "https://www.business-standard.com/rss/markets-106.rss", "enabled": False},
+    {"source": "Business Standard Companies", "method": "rss", "url": "https://www.business-standard.com/rss/companies-101.rss", "enabled": False},
+    {"source": "CNBC-TV18 Business", "method": "rss", "url": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/business.xml", "enabled": True},
+    {"source": "CNBC-TV18 Markets", "method": "rss", "url": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml", "enabled": True},
+    {"source": "The Hindu BusinessLine", "method": "rss", "url": "https://www.thehindubusinessline.com/markets/feeder/default.rss", "enabled": True},
+    {"source": "Financial Express", "method": "rss", "url": "https://www.financialexpress.com/feed/", "enabled": False},
+    {"source": "Economic Times Markets", "method": "rss", "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms", "enabled": True},
+    {"source": "Google News RSS", "method": "rss_search", "url": "https://news.google.com/rss/search", "enabled": True},
+]
+
