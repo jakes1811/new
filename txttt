@@ -7,15 +7,10 @@ git branch
 
 git status
 
-
-PS C:\Users\2000209445\Desktop\Fintel_v6> git fetch origin refs/heads/fintel-v6-local:refs/remotes/origin/fintel-v6-local
-From https://github.com/Lakshminarayanan2114/Fintel
- * [new branch]      fintel-v6-local -> origin/fintel-v6-local
-PS C:\Users\2000209445\Desktop\Fintel_v6> git switch --track -c fintel-v6-local origin/fintel-v6-local
+PS C:\Users\2000209445\Desktop\Fintel_v6> git switch -c fintel-v6-local FETCH_HEAD
+Switched to a new branch 'fintel-v6-local'
+PS C:\Users\2000209445\Desktop\Fintel_v6> git branch --set-upstream-to=origin/fintel-v6-local fintel-v6-local
 fatal: cannot set up tracking information; starting point 'origin/fintel-v6-local' is not a branch
-PS C:\Users\2000209445\Desktop\Fintel_v6> 
-
-
 git switch -c fintel-v6-local FETCH_HEAD
 
 git branch --set-upstream-to=origin/fintel-v6-local fintel-v6-local
