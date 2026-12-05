@@ -1,1 +1,8 @@
-git switch -c fintel-v6-local --track origin/fintel-v6-local
+git fetch origin refs/heads/fintel-v6-local:refs/remotes/origin/fintel-v6-local
+
+git switch --track -c fintel-v6-local origin/fintel-v6-local
+
+
+git branch
+
+git status
