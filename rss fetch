@@ -1,322 +1,242 @@
+"""Multi-publisher RSS ingestion with freshness, deduplication and 429 protection."""
+import calendar
+import email.utils
+import random
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+
+import feedparser
+import requests
+import truststore
 
 from config.companies import COMPANIES
-from config.settings import RSS_POLL_INTERVAL_SECONDS
-
-from producers.news.rss_fetcher import (
-    fetch_initial_news,
-    fetch_incremental_news
+from config.rss_sources import RSS_FEEDS
+from config.settings import (
+    HTTP_TIMEOUT_SECONDS, MAX_RETRIES, NEWS_MAX_AGE_MINUTES,
+    RSS_MIN_REQUEST_INTERVAL_SECONDS, RSS_BACKOFF_MAX_SECONDS,
 )
+from producers.news.company_filter import find_matching_companies
+from producers.news.financial_filter import evaluate_financial_news
 
-from producers.news.metrics import NewsMetrics
+truststore.inject_into_ssl()
 
-from producers.news.article_identity import generate_article_id
-from producers.news.deduplicator import (
-    initialize_database,
-    is_article_seen,
-    mark_article_published,
+FINANCIAL_NEWS_TERMS = (
+    'earnings OR revenue OR profit OR "financial results" OR acquisition '
+    'OR contract OR expansion OR investment OR dividend OR fundraising '
+    'OR regulatory OR order OR partnership OR merger OR debt OR "market share" '
+    'OR analyst OR brokerage OR "target price" OR "shares rise" OR "shares fall" '
+    'OR guidance OR outlook OR capex OR loan OR credit OR inflation OR interest rate '
+    'OR IPO OR buyback OR stake OR approval OR litigation OR export OR import '
+    'OR production OR demand OR supply OR tariff OR commodity'
 )
-from producers.news.news_state import (
-    is_initial_run,
-    load_checkpoints,
-    load_latest_news,
-    update_company_checkpoint,
-    update_latest_news,
-    print_state_summary,
-)
-from producers.news.kafka_publisher import NewsKafkaPublisher
-from producers.news.buffer_manager import BufferManager
-from producers.news.metrics import NewsMetrics
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; FinTelNewsBot/2.0; +https://example.org/fintel)"}
+_session = requests.Session()
+_last_request_at = 0.0
 
 
-class NewsProducer:
+def _throttle():
+    global _last_request_at
+    gap = RSS_MIN_REQUEST_INTERVAL_SECONDS - (time.monotonic() - _last_request_at)
+    if gap > 0:
+        time.sleep(gap)
 
-    def __init__(self):
-        initialize_database()
 
-        self.kafka = NewsKafkaPublisher()
-        self.buffer = BufferManager()
-        self.metrics = NewsMetrics()
-
-    # --------------------------------------------------------
-    # ARTICLE CONVERSION
-    # --------------------------------------------------------
-
-    def prepare_article(self, article):
-
-        url = article.get("link", "")
-        guid = article.get("guid") or article.get("id")
-
-        article_id = generate_article_id(
-            guid=guid,
-            url=url
-        )
-
-        filter_result = article.get("filter_result", {})
-
-        return {
-            "article_id": article_id,
-            "company_symbol": article.get("company_symbol"),
-            "company_name": article.get("company_name"),
-            "headline": article.get("title", ""),
-            "publisher": article.get("publisher", "Unknown"),
-            "published": article.get("published"),
-            "published_at": article.get("published_at"),
-            "description": article.get("summary", ""),
-            "url": url,
-            "source": article.get("retrieved_via", "Google News RSS"),
-            "search_query": article.get("search_query", ""),
-            "news_category": filter_result.get("category", "unclassified"),
-            "quality_score": filter_result.get("score", 0),
-            "filter_reason": filter_result.get("reason", ""),
-            "ingested_at": datetime.now(
-                timezone.utc
-            ).isoformat(),
-        }
-
-    # --------------------------------------------------------
-    # BUFFERED ARTICLE IDS
-    # --------------------------------------------------------
-
-    def get_pending_article_ids(self):
-
-        return {
-            article["article_id"]
-            for _, article in self.buffer.get_pending()
-        }
-
-    # --------------------------------------------------------
-    # PUBLISH ARTICLE
-    # --------------------------------------------------------
-
-    def publish_article(self, article):
-
-        article_id = article["article_id"]
-
-        if is_article_seen(article_id):
-            print(f"[DUPLICATE] Already published: {article_id}")
-            return True
-
+def _get(url, params=None, timeout=HTTP_TIMEOUT_SECONDS):
+    """GET with Retry-After-aware exponential backoff for 429/5xx."""
+    global _last_request_at
+    for attempt in range(MAX_RETRIES + 1):
+        _throttle()
         try:
-            success = self.kafka.publish(article)
-
-            if success:
-                mark_article_published(article_id)
-
-                self.metrics.increment("kafka_published")
-
-                return True
-
-        except Exception as error:
-            print(f"[KAFKA ERROR] {error}")
-
-        # Kafka failed. Persist the article before treating it
-        # as safely queued for future delivery.
-        try:
-            self.buffer.save(article)
-
-            self.metrics.increment("buffered_articles")
-
-            print(f"[BUFFERED] {article_id}")
-
-            return True
-
-        except Exception as error:
-            print(f"[BUFFER ERROR] {error}")
-
-            return False
-
-    # --------------------------------------------------------
-    # REPLAY BUFFER
-    # --------------------------------------------------------
-
-    def replay_buffer(self):
-
-        print("\n========== BUFFER REPLAY ==========")
-
-        pending = self.buffer.get_pending()
-
-        if not pending:
-            print("No pending articles.")
-            return
-
-        print(f"Pending articles: {len(pending)}")
-
-        for file_path, article in pending:
-
-            article_id = article["article_id"]
-
-            if is_article_seen(article_id):
-                self.buffer.remove(file_path)
-                continue
-
-            success = self.kafka.publish(article)
-
-            if success:
-                mark_article_published(article_id)
-                self.buffer.remove(file_path)
-
-                self.metrics.increment("buffer_replayed")
-
-            else:
-                print("Kafka unavailable. Preserving buffer order.")
-                break
-
-    # --------------------------------------------------------
-    # PROCESS SEARCH RESULTS
-    # --------------------------------------------------------
-
-    def process_search_results(self, articles, successful_symbols):
-        articles_by_company = {}
-        for article in articles:
-            symbol = article.get("company_symbol")
-            if symbol:
-                articles_by_company.setdefault(symbol, []).append(article)
-
-        pending_ids = self.get_pending_article_ids()
-
-        for symbol in successful_symbols:
-            company_articles = sorted(
-                articles_by_company.get(symbol, []),
-                key=lambda item: item.get("published_at") or ""
-            )
-
-            all_articles_safe = True
-            for article in company_articles:
-                kafka_article = self.prepare_article(article)
-                article_id = kafka_article["article_id"]
-
-                if is_article_seen(article_id):
-                    update_latest_news(symbol, kafka_article)
-                    self.metrics.increment("duplicates_skipped")
-                    print(f"[DUPLICATE SKIPPED] {symbol} | {article_id}")
-                    continue
-
-                if article_id in pending_ids:
-                    update_latest_news(symbol, kafka_article)
-                    print(f"[ALREADY BUFFERED] {symbol} | {article_id}")
-                    continue
-
-                if not self.publish_article(kafka_article):
-                    all_articles_safe = False
-                    print(f"[STATE NOT UPDATED] {symbol} | Kafka and disk buffering failed.")
-                    continue
-
-                update_latest_news(symbol, kafka_article)
-                self.metrics.increment("articles_processed")
-                print(f"[STATE UPDATED] {symbol} | {kafka_article['headline']}")
-
-            # Advance only after all articles for this symbol were safely
-            # published, buffered, or already known. Keep no-news symbols current.
-            if all_articles_safe:
-                update_company_checkpoint(symbol)
-                if not company_articles:
-                    print(f"[NO NEW NEWS] {symbol} | Checkpoint updated.")
-            else:
-                print(f"[CHECKPOINT HELD] {symbol} | At least one article was not safely stored.")
-
-    # --------------------------------------------------------
-    # ONE INGESTION CYCLE
-    # --------------------------------------------------------
-
-    def run_once(self):
-
-        cycle_start = time.perf_counter()
-
-        print("\n" + "=" * 90)
-        print("                 FINTEL NEWS INGESTION CYCLE")
-        print("=" * 90)
-
-        with self.metrics.track("Buffer Replay", "producer"):
-            # Replay previously buffered articles first.
-            self.replay_buffer()
-
-        with self.metrics.track("RSS News Search", "producer"):
-            # Initial or incremental search.
-            if is_initial_run():
-
-                print("\nMODE: INITIAL FULL SEARCH")
-
-                articles, successful_symbols = fetch_initial_news()
-
-            else:
-
-                print("\nMODE: INCREMENTAL SEARCH")
-
-                checkpoints = load_checkpoints()
-
-                articles, successful_symbols = fetch_incremental_news(
-                    checkpoints
-                )
-
-        print("\n========== SEARCH RESULTS ==========")
-
-        print(f"Articles selected: {len(articles)}")
-        print(f"Successful companies: {len(successful_symbols)}")
-
-        with self.metrics.track("Article Processing and Publishing", "producer"):
-            # Publish selected articles and update state.
-            self.process_search_results(
-                articles,
-                successful_symbols
-            )
-
-        with self.metrics.track("State Summary and Metrics Reporting", "producer"):
-            print_state_summary()
-
-        self.metrics.report()
-
-        print("\n========== INGESTION CYCLE COMPLETED ==========")
-
-    # --------------------------------------------------------
-    # CONTINUOUS PRODUCER
-    # --------------------------------------------------------
-
-    def run(self):
-        print("FinTel News Producer started.")
-
-        print(f"Companies configured: {len(COMPANIES)}")
-        print(
-            f"RSS fetch interval: "
-            f"{RSS_POLL_INTERVAL_SECONDS} seconds"
-        )
-        next_fetch = time.monotonic()
-
-        try:
-
-            while True:
-
-                current_time = time.monotonic()
-
-                # Fetch genuinely new RSS articles every 5 minutes.
-                if current_time >= next_fetch:
-
+            response = _session.get(url, params=params, headers=HEADERS, timeout=timeout)
+            _last_request_at = time.monotonic()
+            if response.status_code == 429 or response.status_code in (500, 502, 503, 504):
+                if attempt >= MAX_RETRIES:
+                    response.raise_for_status()
+                retry_after = response.headers.get("Retry-After")
+                try:
+                    wait = float(retry_after) if retry_after else min(2 ** (attempt + 1), RSS_BACKOFF_MAX_SECONDS)
+                except ValueError:
                     try:
-                        self.run_once()
-
-                    except Exception as error:
-                        print(f"[RSS CYCLE ERROR] {error}")
-
-                    next_fetch = (
-                        time.monotonic()
-                        + RSS_POLL_INTERVAL_SECONDS
-                    )
-
-                time.sleep(1)
-
-        except KeyboardInterrupt:
-
-            print("\nStopping FinTel News Producer...")
-
-        finally:
-
-            self.kafka.close()
-
-            print("FinTel News Producer stopped.")
+                        retry_date = email.utils.parsedate_to_datetime(retry_after)
+                        wait = max(0, (retry_date - datetime.now(timezone.utc)).total_seconds())
+                    except Exception:
+                        wait = min(2 ** (attempt + 1), RSS_BACKOFF_MAX_SECONDS)
+                wait = min(max(wait, 1) + random.uniform(0, 0.5), RSS_BACKOFF_MAX_SECONDS)
+                print(f"[RSS RETRY] HTTP {response.status_code}; waiting {wait:.1f}s")
+                time.sleep(wait)
+                continue
+            response.raise_for_status()
+            return response
+        except requests.RequestException:
+            if attempt >= MAX_RETRIES:
+                raise
+            wait = min(2 ** (attempt + 1), RSS_BACKOFF_MAX_SECONDS) + random.uniform(0, 0.5)
+            time.sleep(wait)
+    raise RuntimeError("RSS request retries exhausted")
 
 
-if __name__ == "__main__":
+def _published_at(entry):
+    parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+    if parsed:
+        return datetime.fromtimestamp(calendar.timegm(parsed), timezone.utc)
+    raw = entry.get("published") or entry.get("updated")
+    if raw:
+        try:
+            dt = email.utils.parsedate_to_datetime(raw)
+            return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt.astimezone(timezone.utc)
+        except Exception:
+            return None
+    return None
 
-    producer = NewsProducer()
-    producer.run()
+
+def _within_freshness(dt, now=None):
+    now = now or datetime.now(timezone.utc)
+    return dt is not None and timedelta(0) <= now - dt <= timedelta(minutes=NEWS_MAX_AGE_MINUTES)
+
+
+def _entry_to_article(entry, source_name):
+    source = entry.get("source", {})
+    publisher = source.get("title", source_name) if isinstance(source, dict) else source_name
+    dt = _published_at(entry)
+    return {
+        "title": entry.get("title", "").strip(),
+        "summary": entry.get("summary", entry.get("description", "")),
+        "link": entry.get("link", ""),
+        "guid": entry.get("id") or entry.get("guid"),
+        "published": entry.get("published") or entry.get("updated"),
+        "published_at": dt.isoformat() if dt else None,
+        "publisher": publisher or source_name,
+        "retrieved_via": source_name,
+    }
+
+
+def validate_article(article, expected_symbol):
+    headline, description = article.get("title", ""), article.get("summary", "")
+    matches = find_matching_companies(headline, description)
+    if expected_symbol not in matches:
+        return False, {"category": "company_mismatch", "score": 0, "reason": "Article does not sufficiently identify the expected company."}
+    result = evaluate_financial_news(headline, description, article.get("publisher", ""))
+    return result.accepted, {"category": result.category, "score": result.score, "reason": result.reason}
+
+
+def _collect_direct_feeds(timeout):
+    articles, successful_sources = [], []
+    stale_or_undated = 0
+    for source in RSS_FEEDS:
+        if not source.get("enabled") or source.get("method") != "rss":
+            continue
+        try:
+            response = _get(source["url"], timeout=timeout)
+            parsed = feedparser.parse(response.content)
+            if getattr(parsed, "bozo", False) and not parsed.entries:
+                raise ValueError(str(parsed.get("bozo_exception", "Invalid RSS feed")))
+            for entry in parsed.entries:
+                item = _entry_to_article(entry, source["source"])
+                published = datetime.fromisoformat(item["published_at"]) if item["published_at"] else None
+                if item["link"] and _within_freshness(published):
+                    articles.append(item)
+                elif item["link"]:
+                    stale_or_undated += 1
+            successful_sources.append(source["source"])
+            print(f"[RSS SOURCE OK] {source['source']}: {len(parsed.entries)} candidates")
+        except Exception as exc:
+            print(f"[RSS SOURCE FAILED] {source['source']}: {exc}")
+    print(f"[RSS FRESHNESS] fresh_candidates={len(articles)} stale_or_missing_timestamp={stale_or_undated}")
+    return articles, successful_sources
+
+
+def _google_fallback(timeout):
+    """Single broad Google News request; company matching happens locally."""
+    source = next((x for x in RSS_FEEDS if x.get("source") == "Google News RSS" and x.get("enabled")), None)
+    if not source:
+        return [], []
+    query = f'(India OR NSE OR BSE OR Indian companies) ({FINANCIAL_NEWS_TERMS}) when:30m'
+    try:
+        response = _get(source["url"], params={"q": query, "hl": "en-IN", "gl": "IN", "ceid": "IN:en"}, timeout=timeout)
+        parsed = feedparser.parse(response.content)
+        articles = [_entry_to_article(entry, "Google News RSS") for entry in parsed.entries]
+        articles = [item for item in articles if item.get("link")]
+        print(f"[GOOGLE FALLBACK OK] candidates={len(articles)} (single shared query)")
+        return articles, list(COMPANIES)
+    except Exception as exc:
+        print(f"[GOOGLE FALLBACK FAILED] {exc}")
+        return [], []
+
+
+def _map_and_filter(raw_articles, checkpoints=None, initial=False):
+    now = datetime.now(timezone.utc)
+    seen = set()
+    output, successful_symbols = [], set()
+    rejection_counts = {"stale_or_missing_timestamp": 0, "duplicate_url": 0, "no_company_match": 0, "checkpoint_old": 0, "financial_filter_rejected": 0}
+    checkpoints = checkpoints or {}
+    for raw in raw_articles:
+        published = datetime.fromisoformat(raw["published_at"]) if raw.get("published_at") else None
+        if not _within_freshness(published, now):
+            rejection_counts["stale_or_missing_timestamp"] += 1
+            continue
+        link = raw.get("link", "")
+        if not link or link in seen:
+            rejection_counts["duplicate_url"] += 1
+            continue
+        seen.add(link)
+        matches = find_matching_companies(raw.get("title", ""), raw.get("summary", ""))
+        if not matches:
+            rejection_counts["no_company_match"] += 1
+            continue
+        for symbol in matches:
+            checkpoint_value = checkpoints.get(symbol)
+            if not initial and checkpoint_value:
+                checkpoint = datetime.fromisoformat(checkpoint_value)
+                if checkpoint.tzinfo is None:
+                    checkpoint = checkpoint.replace(tzinfo=timezone.utc)
+                if published <= checkpoint:
+                    rejection_counts["checkpoint_old"] += 1
+                    continue
+            accepted, result = validate_article(raw, symbol)
+            if not accepted:
+                rejection_counts["financial_filter_rejected"] += 1
+                continue
+            article = dict(raw)
+            article.update({
+                "company_symbol": symbol,
+                "company_name": COMPANIES[symbol]["name"],
+                "filter_result": result,
+            })
+            output.append(article)
+            successful_symbols.add(symbol)
+    output.sort(key=lambda a: a.get("published_at") or "")
+    print("[ARTICLE FILTER DIAGNOSTICS] " + " | ".join(f"{key}={value}" for key, value in rejection_counts.items()))
+    return output, sorted(successful_symbols)
+
+
+def fetch_initial_news(timeout=HTTP_TIMEOUT_SECONDS):
+    print("\n[FINTEL] Initial multi-source news collection; freshness limit: %s minutes" % NEWS_MAX_AGE_MINUTES)
+    raw, sources = _collect_direct_feeds(timeout)
+    articles, matched = _map_and_filter(raw, initial=True)
+    if not articles:
+        print("[FALLBACK] No qualifying direct-feed articles; trying one shared Google News query")
+        fallback_raw, fallback_symbols = _google_fallback(timeout)
+        fallback_articles, fallback_matched = _map_and_filter(fallback_raw, initial=True)
+        raw.extend(fallback_raw)
+        articles.extend(fallback_articles)
+        matched = sorted(set(matched).union(fallback_matched, fallback_symbols))
+    if sources:
+        matched = sorted(set(matched).union(COMPANIES))
+    print(f"[INITIAL SUMMARY] sources_ok={len(sources)} qualifying_articles={len(articles)} companies_checked={len(matched)}")
+    return articles, matched
+
+
+def fetch_incremental_news(checkpoints, timeout=HTTP_TIMEOUT_SECONDS):
+    print("\n[FINTEL] Incremental multi-source search; freshness limit: %s minutes" % NEWS_MAX_AGE_MINUTES)
+    raw, sources = _collect_direct_feeds(timeout)
+    articles, matched = _map_and_filter(raw, checkpoints=checkpoints, initial=False)
+    if not articles:
+        print("[FALLBACK] No qualifying direct-feed articles; trying one shared Google News query")
+        fallback_raw, fallback_symbols = _google_fallback(timeout)
+        fallback_articles, fallback_matched = _map_and_filter(fallback_raw, checkpoints=checkpoints, initial=False)
+        articles.extend(fallback_articles)
+        matched = sorted(set(matched).union(fallback_matched, fallback_symbols))
+    if sources:
+        matched = sorted(set(matched).union(COMPANIES))
+    print(f"[INCREMENTAL SUMMARY] sources_ok={len(sources)} qualifying_new_articles={len(articles)} companies_checked={len(matched)}")
+    return articles, matched
