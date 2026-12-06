@@ -13,3 +13,18 @@ notepad .env.v6
 Get-Content scripts/setup-v6.ps1
 
 Get-ChildItem -Name *requirements*
+
+
+PS C:\Users\2000209445\Desktop\Fintel_V6_LOCAL> .\.venv-v6\Scripts\Activate.ps1
+.\.venv-v6\Scripts\Activate.ps1 : File 
+C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\.venv-v6\Scripts\Activate.ps1 
+cannot be loaded because running scripts is disabled on this system. For 
+more information, see about_Execution_Policies at 
+https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:1
++ .\.venv-v6\Scripts\Activate.ps1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS C:\Users\2000209445\Desktop\Fintel_V6_LOCAL> 
+
