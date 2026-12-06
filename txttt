@@ -10,3 +10,6 @@ ENCODING = 'UTF8';
 
 -- Allow database connections
 GRANT CONNECT ON DATABASE fintel_v6 TO fintel_v6;
+
+
+DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@127.0.0.1:5432/fintel_v6
