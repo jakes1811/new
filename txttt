@@ -1,18 +1,12 @@
-pyspark==3.5.3
-delta-spark==3.3.2
-kafka-python>=2.2,<3
-psycopg[binary]>=3.2,<4
-requests>=2.32,<3
-feedparser>=6,<7
-python-dotenv>=1,<2
-numpy>=1.26,<2
-pandas>=2.2,<3
-pyarrow>=18,<21
-transformers>=4.45,<5
-sentence-transformers>=3.3,<4
-faiss-cpu>=1.8,<2
-streamlit>=1.42,<2
-plotly>=5.24,<7
-pytest>=8,<9
-psutil>=6,<8
-tzdata
+-- Create a dedicated login role
+CREATE ROLE fintel_v6
+WITH LOGIN
+PASSWORD 'YourStrongPassword123';
+
+-- Create the FinTel V6 database
+CREATE DATABASE fintel_v6
+WITH OWNER = fintel_v6
+ENCODING = 'UTF8';
+
+-- Allow database connections
+GRANT CONNECT ON DATABASE fintel_v6 TO fintel_v6;
