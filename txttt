@@ -1,55 +1,18 @@
-Microsoft Windows [Version 10.0.26300.9974]
-(c) Microsoft Corporation. All rights reserved.
-
-C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>.\.venv-v6\Scripts\Activate    
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>python --version
-Python 3.12.2
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>where.exe python
-C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\.venv-v6\Scripts\python.exe
-C:\Program Files\Python314\python.exe
-C:\Program Files\Python312\python.exe
-C:\Users\2000209445\AppData\Local\Microsoft\WindowsApps\python.exe
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>$env:V6_EXTERNAL_INFRA="true"
-The filename, directory name, or volume label syntax is incorrect.
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>Copy-Item .env.v6.example .env.v6
-'Copy-Item' is not recognized as an internal or external command,
-operable program or batch file.
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>copy .env.v6.example .env.v6 
-        1 file(s) copied.
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>notepad .env.v6
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>set V6_EXTERNAL_INFRA=true
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>dir /s /b requirements*.txt pyproject.toml
-C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\Final_Pipeline\requirements.txt
-C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\Final_Pipeline\Market_ticker\requirements.txt
-C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\Final_Pipeline\silver_news\requirements.txt
-C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\fintel_v5\requirements.txt
-C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\fintel_v6\requirements.txt
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>type scripts\setup-v6.ps1
-$ErrorActionPreference = 'Stop'
-Set-Location (Join-Path $PSScriptRoot '..')
-java -version
-if ($LASTEXITCODE -ne 0) { throw 'Install Java 17 first' }
-py -3.11 -m venv .venv-v6
-if ($LASTEXITCODE -ne 0) { throw 'Python 3.11 venv setup failed' }
-$python = (Resolve-Path '.venv-v6\Scripts\python.exe').Path
-& $python -m pip install --upgrade pip
-if ($LASTEXITCODE -ne 0) { throw 'pip upgrade failed' }
-& $python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
-if ($LASTEXITCODE -ne 0) { throw 'PyTorch install failed' }
-& $python -m pip install -r fintel_v6/requirements.txt
-if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed' }
-if (-not (Test-Path '.env.v6')) { Copy-Item '.env.v6.example' '.env.v6' }
-& $python -m compileall -q fintel_v6
-& $python -m pytest -q tests_v6
-if ($LASTEXITCODE -ne 0) { throw 'Tests failed' }
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>
+pyspark==3.5.3
+delta-spark==3.3.2
+kafka-python>=2.2,<3
+psycopg[binary]>=3.2,<4
+requests>=2.32,<3
+feedparser>=6,<7
+python-dotenv>=1,<2
+numpy>=1.26,<2
+pandas>=2.2,<3
+pyarrow>=18,<21
+transformers>=4.45,<5
+sentence-transformers>=3.3,<4
+faiss-cpu>=1.8,<2
+streamlit>=1.42,<2
+plotly>=5.24,<7
+pytest>=8,<9
+psutil>=6,<8
+tzdata
