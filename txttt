@@ -1,20 +1,8 @@
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>echo %HADOOP_HOME%
-%HADOOP_HOME%
+set HADOOP_HOME=C:\hadoop
 
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>where winutils.exe
-C:\hadoop\bin\winutils.exe
+set hadoop.home.dir=C:\hadoop
 
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>dir C:\hadoop\bin
- Volume in drive C has no label.
- Volume Serial Number is 8EFC-765E
+set PATH=%PATH%;C:\hadoop\
+echo %HADOOP_HOME%
 
- Directory of C:\hadoop\bin
-
-11-11-2026  21:46    <DIR>          .
-30-10-2026  16:23    <DIR>          ..
-30-10-2026  16:22            78,848 hadoop.dll
-30-10-2026  16:22           119,296 winutils.exe
-               2 File(s)        198,144 bytes
-               2 Dir(s)  347,469,705,216 bytes free
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>
+winutils.exe
