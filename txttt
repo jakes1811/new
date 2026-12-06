@@ -1,19 +1,5 @@
--- Create a dedicated login role
-CREATE ROLE fintel_v6
-WITH LOGIN
-PASSWORD 'YourStrongPassword123';
-
--- Create the FinTel V6 database
-CREATE DATABASE fintel_v6
-WITH OWNER = fintel_v6
-ENCODING = 'UTF8';
-
--- Allow database connections
-GRANT CONNECT ON DATABASE fintel_v6 TO fintel_v6;
-
-
-DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@127.0.0.1:5432/fintel_v6
-
-python -m pip install "psycopg[binary]>=3.2,<4" python-dotenv
-
-python -c "from dotenv import load_dotenv; import os, psycopg; load_dotenv('.env.v6'); conn=psycopg.connect(os.environ['DATABASE_URL']); print('POSTGRESQL CONNECTION SUCCESSFUL'); print('Database:', conn.info.dbname); print('User:', conn.info.user); conn.close()"
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\fintel_v6>python -c "from dotenv import load_dotenv; import os, psycopg; load_dotenv('.env.v6'); conn=psycopg.connect(os.environ['DATABASE_URL']); print('POSTGRESQL CONNECTION SUCCESSFUL'); print('Database:', conn.info.dbname); print('User:', conn.info.user); conn.close()"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'DATABASE_URL'
