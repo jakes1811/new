@@ -1,94 +1,362 @@
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\start-v6.ps1
-2026-12-06T14:34:34.786+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:34:36.787+05:30 WARNING root Infrastructure not ready 1/30: NoBrokersAvailable
-2026-12-06T14:34:39.021+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:34:41.032+05:30 WARNING root Infrastructure not ready 2/30: NoBrokersAvailable
-2026-12-06T14:34:43.272+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:34:45.281+05:30 WARNING root Infrastructure not ready 3/30: NoBrokersAvailable
-2026-12-06T14:34:47.515+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:34:49.522+05:30 WARNING root Infrastructure not ready 4/30: NoBrokersAvailable
-2026-12-06T14:34:51.842+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:34:53.843+05:30 WARNING root Infrastructure not ready 5/30: NoBrokersAvailable
-2026-12-06T14:34:56.137+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:34:58.128+05:30 WARNING root Infrastructure not ready 6/30: NoBrokersAvailable
-2026-12-06T14:35:00.365+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:35:02.365+05:30 WARNING root Infrastructure not ready 7/30: NoBrokersAvailable
-2026-12-06T14:35:04.556+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:35:06.567+05:30 WARNING root Infrastructure not ready 8/30: NoBrokersAvailable
-2026-12-06T14:35:08.827+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:35:08.841+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
-2026-12-06T14:35:08.841+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
-2026-12-06T14:35:08.899+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
-2026-12-06T14:35:08.899+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
-2026-12-06T14:35:08.899+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
-2026-12-06T14:35:08.921+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
-2026-12-06T14:35:09.634+05:30 INFO __main__ START engine pid=21268
-2026-12-06T14:35:09.782+05:30 INFO __main__ START news pid=27140
-2026-12-06T14:35:09.928+05:30 INFO __main__ START stock pid=6708
-2026-12-06T14:35:10.075+05:30 INFO __main__ START dashboard pid=9020
-2026-12-06T14:35:12.809+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:35:12.817+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
-2026-12-06T14:35:12.817+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
-2026-12-06T14:35:12.911+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
-2026-12-06T14:35:12.923+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
-2026-12-06T14:35:12.923+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
-2026-12-06T14:35:13.298+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
-2026-12-06T14:35:13.307+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
-2026-12-06T14:35:13.309+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
-2026-12-06T14:35:13.552+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
-2026-12-06T14:35:13.562+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
-2026-12-06T14:35:13.566+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
-2026-12-06T14:35:15.883+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547915864 input=4 output=4 duration=2385.7ms {} ==========
-2026-12-06T14:35:15.927+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547915905 input=None output=None duration=2689.6ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:16.212+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547916195 input=7 output=7 duration=2710.0ms {} ==========
-2026-12-06T14:35:16.243+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547916224 input=None output=None duration=3006.9ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:16.532+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547916513 input=None output=None duration=3291.4ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:16.870+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547916865 input=None output=None duration=3642.1ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:16.956+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547916932 input=5 output=5 duration=3485.2ms {} ==========
-2026-12-06 14:35:17.387 Uvicorn server started on 127.0.0.1:8501
-2026-12-06T14:35:17.855+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=0 input=3 output=3 duration=5026.9ms {'pending': 0} ==========
-2026-12-06T14:35:18.058+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=0 input=1 output=1 duration=4995.1ms {'pending': 0} ==========
+  File "C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\.venv-v6\Lib\site-packages\py4j\java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\.venv-v6\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 179, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\.venv-v6\Lib\site-packages\py4j\protocol.py", line 326, in get_return_value
+    raise Py4JJavaError(
+py4j.protocol.Py4JJavaError: An error occurred while calling o130.save.
+: org.apache.spark.SparkException: Job aborted due to stage failure: Task 2 in stage 0.0 failed 1 times, most recent failure: Lost task 2.0 in stage 0.0 (TID 2) (127.0.0.1 executor driver): org.apache.spark.SparkException: Python worker exited unexpectedly (crashed)
+        at org.apache.spark.api.python.BasePythonRunner$ReaderIterator$$anonfun$1.applyOrElse(PythonRunner.scala:612)
+        at org.apache.spark.api.python.BasePythonRunner$ReaderIterator$$anonfun$1.applyOrElse(PythonRunner.scala:594)
+        at scala.runtime.AbstractPartialFunction.apply(AbstractPartialFunction.scala:38)
+        at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:789)
+        at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:766)
+        at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.hasNext(PythonRunner.scala:525)
+        at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+        at scala.collection.Iterator$$anon$11.hasNext(Iterator.scala:491)
+        at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+        at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.executeTask(DeltaFileFormatWriter.scala:428)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.$anonfun$executeWrite$3(DeltaFileFormatWriter.scala:279)
+        at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+        at org.apache.spark.scheduler.Task.run(Task.scala:141)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.EOFException
+        at java.base/java.io.DataInputStream.readInt(DataInputStream.java:386)
+        at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:774)
+        ... 22 more
 
-  You can now view your Streamlit app in your browser.
+Driver stacktrace:
+        at org.apache.spark.scheduler.DAGScheduler.failJobAndIndependentStages(DAGScheduler.scala:2856)
+        at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2(DAGScheduler.scala:2792)
+        at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2$adapted(DAGScheduler.scala:2791)
+        at scala.collection.mutable.ResizableArray.foreach(ResizableArray.scala:62)
+        at scala.collection.mutable.ResizableArray.foreach$(ResizableArray.scala:55)
+        at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:49)
+        at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:2791)
+        at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1(DAGScheduler.scala:1247)
+        at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1$adapted(DAGScheduler.scala:1247)
+        at scala.Option.foreach(Option.scala:407)
+        at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:1247)
+        at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.doOnReceive(DAGScheduler.scala:3060)
+        at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:2994)
+        at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:2983)
+        at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:49)
+        at org.apache.spark.scheduler.DAGScheduler.runJob(DAGScheduler.scala:989)
+        at org.apache.spark.SparkContext.runJob(SparkContext.scala:2393)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.$anonfun$executeWrite$1(DeltaFileFormatWriter.scala:267)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.writeAndCommit(DeltaFileFormatWriter.scala:300)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.executeWrite(DeltaFileFormatWriter.scala:236)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.write(DeltaFileFormatWriter.scala:216)
+        at org.apache.spark.sql.delta.files.TransactionalWrite.$anonfun$writeFiles$2(TransactionalWrite.scala:456)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$6(SQLExecution.scala:125)
+        at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:201)
+        at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$1(SQLExecution.scala:108)
+        at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+        at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:66)
+        at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles(TransactionalWrite.scala:414)
+        at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles$(TransactionalWrite.scala:372)
+        at org.apache.spark.sql.delta.OptimisticTransaction.writeFiles(OptimisticTransaction.scala:165)
+        at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles(TransactionalWrite.scala:247)
+        at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles$(TransactionalWrite.scala:243)
+        at org.apache.spark.sql.delta.OptimisticTransaction.writeFiles(OptimisticTransaction.scala:165)
+        at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles(TransactionalWrite.scala:236)
+        at org.apache.spark.sql.delta.files.TransactionalWrite.writeFiles$(TransactionalWrite.scala:233)
+        at org.apache.spark.sql.delta.OptimisticTransaction.writeFiles(OptimisticTransaction.scala:165)
+        at org.apache.spark.sql.delta.commands.WriteIntoDelta.writeFiles(WriteIntoDelta.scala:377)
+        at org.apache.spark.sql.delta.commands.WriteIntoDelta.writeAndReturnCommitData(WriteIntoDelta.scala:340)
+        at org.apache.spark.sql.delta.commands.WriteIntoDelta.$anonfun$run$1(WriteIntoDelta.scala:108)
+        at org.apache.spark.sql.delta.DeltaLog.withNewTransaction(DeltaLog.scala:241)
+        at org.apache.spark.sql.delta.commands.WriteIntoDelta.run(WriteIntoDelta.scala:103)
+        at org.apache.spark.sql.delta.sources.DeltaDataSource.createRelation(DeltaDataSource.scala:206)
+        at org.apache.spark.sql.execution.datasources.SaveIntoDataSourceCommand.run(SaveIntoDataSourceCommand.scala:48)
+        at org.apache.spark.sql.execution.command.ExecutedCommandExec.sideEffectResult$lzycompute(commands.scala:75)
+        at org.apache.spark.sql.execution.command.ExecutedCommandExec.sideEffectResult(commands.scala:73)
+        at org.apache.spark.sql.execution.command.ExecutedCommandExec.executeCollect(commands.scala:84)
+        at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.$anonfun$applyOrElse$1(QueryExecution.scala:107)
+        at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$6(SQLExecution.scala:125)
+        at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:201)
+        at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$1(SQLExecution.scala:108)
+        at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+        at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:66)
+        at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.applyOrElse(QueryExecution.scala:107)
+        at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.applyOrElse(QueryExecution.scala:98)
+        at org.apache.spark.sql.catalyst.trees.TreeNode.$anonfun$transformDownWithPruning$1(TreeNode.scala:461)
+        at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:76)
+        at org.apache.spark.sql.catalyst.trees.TreeNode.transformDownWithPruning(TreeNode.scala:461)
+        at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.org$apache$spark$sql$catalyst$plans$logical$AnalysisHelper$$super$transformDownWithPruning(LogicalPlan.scala:32)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning(AnalysisHelper.scala:267)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning$(AnalysisHelper.scala:263)
+        at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:32)
+        at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:32)
+        at org.apache.spark.sql.catalyst.trees.TreeNode.transformDown(TreeNode.scala:437)
+        at org.apache.spark.sql.execution.QueryExecution.eagerlyExecuteCommands(QueryExecution.scala:98)
+        at org.apache.spark.sql.execution.QueryExecution.commandExecuted$lzycompute(QueryExecution.scala:85)
+        at org.apache.spark.sql.execution.QueryExecution.commandExecuted(QueryExecution.scala:83)
+        at org.apache.spark.sql.execution.QueryExecution.assertCommandExecuted(QueryExecution.scala:142)
+        at org.apache.spark.sql.DataFrameWriter.runCommand(DataFrameWriter.scala:869)
+        at org.apache.spark.sql.DataFrameWriter.saveToV1Source(DataFrameWriter.scala:391)
+        at org.apache.spark.sql.DataFrameWriter.saveInternal(DataFrameWriter.scala:358)
+        at org.apache.spark.sql.DataFrameWriter.save(DataFrameWriter.scala:243)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+        at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:282)
+        at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+        at py4j.commands.CallCommand.execute(CallCommand.java:79)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Python worker exited unexpectedly (crashed)
+        at org.apache.spark.api.python.BasePythonRunner$ReaderIterator$$anonfun$1.applyOrElse(PythonRunner.scala:612)
+        at org.apache.spark.api.python.BasePythonRunner$ReaderIterator$$anonfun$1.applyOrElse(PythonRunner.scala:594)
+        at scala.runtime.AbstractPartialFunction.apply(AbstractPartialFunction.scala:38)
+        at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:789)
+        at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:766)
+        at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.hasNext(PythonRunner.scala:525)
+        at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+        at scala.collection.Iterator$$anon$11.hasNext(Iterator.scala:491)
+        at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+        at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.executeTask(DeltaFileFormatWriter.scala:428)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.$anonfun$executeWrite$3(DeltaFileFormatWriter.scala:279)
+        at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+        at org.apache.spark.scheduler.Task.run(Task.scala:141)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        ... 1 more
+Caused by: java.io.EOFException
+        at java.base/java.io.DataInputStream.readInt(DataInputStream.java:386)
+        at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:774)
+        ... 22 more
 
-  URL: http://127.0.0.1:8501
+26/12/06 14:38:16 ERROR Utils: Aborting task
+java.lang.ExceptionInInitializerError
+        at org.apache.spark.sql.kafka010.KafkaBatchPartitionReader.<init>(KafkaBatchPartitionReader.scala:68)
+        at org.apache.spark.sql.kafka010.KafkaBatchReaderFactory$.createReader(KafkaBatchPartitionReader.scala:56)
+        at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.advanceToNextIter(DataSourceRDD.scala:84)
+        at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.hasNext(DataSourceRDD.scala:63)
+        at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+        at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+        at org.apache.spark.sql.execution.datasources.FileFormatDataWriter.writeWithIterator(FileFormatDataWriter.scala:91)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.$anonfun$executeTask$1(DeltaFileFormatWriter.scala:450)
+        at org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1397)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.executeTask(DeltaFileFormatWriter.scala:457)
+        at org.apache.spark.sql.delta.files.DeltaFileFormatWriter$.$anonfun$executeWrite$3(DeltaFileFormatWriter.scala:279)
+        at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+        at org.apache.spark.scheduler.Task.run(Task.scala:141)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.NullPointerException: Cannot invoke "org.apache.spark.SparkEnv.conf()" because the return value of "org.apache.spark.SparkEnv$.get()" is null
+        at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer$.<init>(KafkaDataConsumer.scala:682)
+        at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer$.<clinit>(KafkaDataConsumer.scala)
+        ... 25 more
+2026-12-06T14:38:16.702+05:30 INFO py4j.clientserver Closing down clientserver connection
+26/12/06 14:38:17 ERROR DeltaFileFormatWriter: Job job_202612061438093884745918501596334_0001 aborted.
+26/12/06 14:38:17 ERROR TaskContextImpl: Error in TaskCompletionListener
+org.apache.spark.SparkException: Block broadcast_1 does not exist
+        at org.apache.spark.errors.SparkCoreErrors$.blockDoesNotExistError(SparkCoreErrors.scala:318)
+        at org.apache.spark.storage.BlockInfoManager.blockInfo(BlockInfoManager.scala:269)
+        at org.apache.spark.storage.BlockInfoManager.unlock(BlockInfoManager.scala:390)
+        at org.apache.spark.storage.BlockManager.releaseLock(BlockManager.scala:1309)
+        at org.apache.spark.broadcast.TorrentBroadcast.$anonfun$releaseBlockManagerLock$1(TorrentBroadcast.scala:319)
+        at org.apache.spark.broadcast.TorrentBroadcast.$anonfun$releaseBlockManagerLock$1$adapted(TorrentBroadcast.scala:319)
+        at org.apache.spark.TaskContext$$anon$1.onTaskCompletion(TaskContext.scala:137)
+        at org.apache.spark.TaskContextImpl.$anonfun$invokeTaskCompletionListeners$1(TaskContextImpl.scala:144)
+        at org.apache.spark.TaskContextImpl.$anonfun$invokeTaskCompletionListeners$1$adapted(TaskContextImpl.scala:144)
+        at org.apache.spark.TaskContextImpl.invokeListeners(TaskContextImpl.scala:199)
+        at org.apache.spark.TaskContextImpl.invokeTaskCompletionListeners(TaskContextImpl.scala:144)
+        at org.apache.spark.TaskContextImpl.markTaskCompleted(TaskContextImpl.scala:137)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:177)
+        at org.apache.spark.scheduler.Task.run(Task.scala:141)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/06 14:38:17 ERROR Utils: Uncaught exception in thread Executor task launch worker for task 0.0 in stage 1.0 (TID 3)
+java.lang.NullPointerException: Cannot invoke "org.apache.spark.SparkEnv.blockManager()" because the return value of "org.apache.spark.SparkEnv$.get()" is null
+        at org.apache.spark.scheduler.Task.$anonfun$run$3(Task.scala:146)
+        at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375)
+        at org.apache.spark.scheduler.Task.run(Task.scala:144)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/06 14:38:17 ERROR ShutdownHookManager: Exception while deleting Spark temp dir: C:\Users\2000209445\AppData\Local\Temp\spark-48006018-c1b3-4b10-acc0-1765c958eb23\userFiles-7ddcbb2f-9465-45dc-9925-48fb46986868
+java.io.IOException: Failed to delete: C:\Users\2000209445\AppData\Local\Temp\spark-48006018-c1b3-4b10-acc0-1765c958eb23\userFiles-7ddcbb2f-9465-45dc-9925-48fb46986868\org.xerial.snappy_snappy-java-1.1.10.5.jar
+        at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingJavaIO(JavaUtils.java:147)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:117)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingJavaIO(JavaUtils.java:130)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:117)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:90)
+        at org.apache.spark.util.SparkFileUtils.deleteRecursively(SparkFileUtils.scala:121)
+        at org.apache.spark.util.SparkFileUtils.deleteRecursively$(SparkFileUtils.scala:120)
+        at org.apache.spark.util.Utils$.deleteRecursively(Utils.scala:1126)
+        at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4(ShutdownHookManager.scala:65)
+        at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4$adapted(ShutdownHookManager.scala:62)
+        at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+        at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+        at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+        at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$2(ShutdownHookManager.scala:62)
+        at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214)
+        at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+        at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at scala.util.Try$.apply(Try.scala:213)
+        at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188)
+        at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178)
+        at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+        at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/06 14:38:17 ERROR Executor: Exception in task 0.0 in stage 1.0 (TID 3): [TASK_WRITE_FAILED] Task failed while writing rows to file:/C:/Users/2000209445/Desktop/Fintel_V6_LOCAL/.fintel-v6/sim/bronze/stock.
+26/12/06 14:38:17 ERROR ShutdownHookManager: Exception while deleting Spark temp dir: C:\Users\2000209445\AppData\Local\Temp\spark-48006018-c1b3-4b10-acc0-1765c958eb23
+java.io.IOException: Failed to delete: C:\Users\2000209445\AppData\Local\Temp\spark-48006018-c1b3-4b10-acc0-1765c958eb23\userFiles-7ddcbb2f-9465-45dc-9925-48fb46986868\org.xerial.snappy_snappy-java-1.1.10.5.jar
+        at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingJavaIO(JavaUtils.java:147)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:117)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingJavaIO(JavaUtils.java:130)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:117)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingJavaIO(JavaUtils.java:130)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:117)
+        at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:90)
+        at org.apache.spark.util.SparkFileUtils.deleteRecursively(SparkFileUtils.scala:121)
+        at org.apache.spark.util.SparkFileUtils.deleteRecursively$(SparkFileUtils.scala:120)
+        at org.apache.spark.util.Utils$.deleteRecursively(Utils.scala:1126)
+        at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4(ShutdownHookManager.scala:65)
+        at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4$adapted(ShutdownHookManager.scala:62)
+        at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+        at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+        at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+        at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$2(ShutdownHookManager.scala:62)
+        at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214)
+        at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+        at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at scala.util.Try$.apply(Try.scala:213)
+        at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188)
+        at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178)
+        at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+        at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+SUCCESS: The process with PID 29140 (child process of PID 5524) has been terminated.
+SUCCESS: The process with PID 27340 (child process of PID 5524) has been terminated.
+SUCCESS: The process with PID 5524 (child process of PID 28580) has been terminated.
+ERROR: The process with PID 28580 (child process of PID 25820) could not be terminated.
+Reason: There is no running instance of the task.
+ERROR: The process with PID 25820 (child process of PID 30528) could not be terminated.
+Reason: The operation attempted is not supported.
+ERROR: The process with PID 30528 (child process of PID 24316) could not be terminated.
+Reason: The operation attempted is not supported.
+2026-12-06T14:38:19.621+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=36 input=1 output=1 duration=5011.9ms {'pending': 0} ==========
+2026-12-06 14:38:19.936 Please replace `use_container_width` with `width`.
 
-2026-12-06T14:35:18.253+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547918248 input=15 output=15 duration=4775.5ms {} ==========
-2026-12-06T14:35:18.997+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547918975 input=1 output=1 duration=2761.7ms {} ==========
-2026-12-06T14:35:19.208+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547919187 input=None output=None duration=2316.7ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:19.626+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547919605 input=None output=None duration=2734.5ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:19.917+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547919895 input=4 output=4 duration=3683.2ms {} ==========
-2026-12-06T14:35:19.979+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547919957 input=None output=None duration=3088.2ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:20.449+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547920423 input=None output=None duration=3555.2ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:21.835+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547921828 input=9 output=9 duration=2830.4ms {} ==========
-2026-12-06T14:35:22.851+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547922828 input=10 output=10 duration=3829.4ms {} ==========
-2026-12-06T14:35:22.904+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547922883 input=None output=None duration=2431.8ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:22.948+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=1 input=8 output=8 duration=5062.4ms {'pending': 0} ==========
-2026-12-06T14:35:23.130+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=1 input=0 output=0 duration=5061.2ms {'pending': 0} ==========
-2026-12-06T14:35:23.200+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547923181 input=7 output=7 duration=4182.1ms {} ==========
-2026-12-06T14:35:23.266+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547923240 input=None output=None duration=2790.7ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:23.504+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547923482 input=10 output=10 duration=3567.9ms {} ==========
-2026-12-06T14:35:23.556+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547923537 input=None output=None duration=3087.5ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:24.022+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547924001 input=None output=None duration=3549.4ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:26.148+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547926142 input=45 output=45 duration=4300.6ms {} ==========
-2026-12-06T14:35:26.757+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547926724 input=1 output=1 duration=3219.3ms {} ==========
-2026-12-06T14:35:27.214+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547927190 input=None output=None duration=3166.3ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:27.288+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547927266 input=21 output=21 duration=3760.5ms {} ==========
-2026-12-06T14:35:27.702+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547927696 input=None output=None duration=3673.1ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:27.769+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547927743 input=8 output=8 duration=4238.7ms {} ==========
-2026-12-06T14:35:28.024+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=2 input=4 output=4 duration=5016.4ms {'pending': 0} ==========
-2026-12-06T14:35:28.089+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547928066 input=None output=None duration=4042.0ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:28.187+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=2 input=1 output=1 duration=5012.8ms {'pending': 0} ==========
-2026-12-06T14:35:28.600+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547928577 input=None output=None duration=4552.4ms {'error': 'SSLError'} ==========
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T14:38:20.630+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=36 input=1 output=1 duration=5011.2ms {'pending': 0} ==========
+2026-12-06 14:38:21.094 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T14:38:23.207+05:30 WARNING __main__ RESTART engine previous exit=1
+2026-12-06T14:38:23.273+05:30 INFO __main__ START engine pid=17824
+2026-12-06T14:38:24.645+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=37 input=0 output=0 duration=5014.9ms {'pending': 0} ==========
+2026-12-06 14:38:24.787 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T14:38:25.673+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=37 input=0 output=0 duration=5033.0ms {'pending': 0} ==========
+2026-12-06 14:38:27.665 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T14:38:29.653+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=38 input=1 output=1 duration=5004.1ms {'pending': 0} ==========
+2026-12-06T14:38:30.702+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=38 input=1 output=1 duration=5019.3ms {'pending': 0} ==========
+2026-12-06 14:38:31.457 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 14:38:33.807 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T14:38:34.669+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=39 input=0 output=0 duration=5008.9ms {'pending': 0} ==========
+2026-12-06T14:38:35.757+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=39 input=0 output=0 duration=5049.5ms {'pending': 0} ==========
+2026-12-06 14:38:37.013 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06 14:38:39.675 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T14:38:39.722+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=40 input=1 output=1 duration=5047.5ms {'pending': 0} ==========
+2026-12-06T14:38:40.775+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=40 input=1 output=1 duration=5007.8ms {'pending': 0} ==========
 :: loading settings :: url = jar:file:/C:/Users/2000209445/Desktop/Fintel_V6_LOCAL/.venv-v6/Lib/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
-2026-12-06T14:35:30.279+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547930256 input=6 output=6 duration=2488.3ms {} ==========
 Ivy Default Cache set to: C:\Users\2000209445\.ivy2\cache
 The jars for the packages stored in: C:\Users\2000209445\.ivy2\jars
 io.delta#delta-spark_2.12 added as a dependency
 org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
-:: resolving dependencies :: org.apache.spark#spark-submit-parent-fa39d4b6-db2e-444e-91fd-ecd4eea54ed4;1.0
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-c142e3da-731b-4422-badf-3df4cb43f1d2;1.0
         confs: [default]
-2026-12-06T14:35:30.694+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547930670 input=9 output=9 duration=2898.3ms {} ==========
         found io.delta#delta-spark_2.12;3.3.2 in central
         found io.delta#delta-storage;3.3.2 in central
         found org.antlr#antlr4-runtime;4.9.3 in central
@@ -96,17 +364,14 @@ org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
         found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
         found org.apache.kafka#kafka-clients;3.4.1 in central
         found org.lz4#lz4-java;1.8.0 in central
-2026-12-06T14:35:32.097+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547932071 input=None output=None duration=3471.6ms {'error': 'SSLError'} ==========
         found org.xerial.snappy#snappy-java;1.1.10.5 in central
         found org.slf4j#slf4j-api;2.0.7 in central
         found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
         found org.apache.hadoop#hadoop-client-api;3.3.4 in central
-2026-12-06T14:35:32.526+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547932491 input=0 output=0 duration=4719.7ms {} ==========
         found commons-logging#commons-logging;1.1.3 in central
         found com.google.code.findbugs#jsr305;3.0.0 in central
         found org.apache.commons#commons-pool2;2.11.1 in central
-2026-12-06T14:35:32.865+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547932859 input=None output=None duration=4260.0ms {'error': 'SSLError'} ==========
-:: resolution report :: resolve 2245ms :: artifacts dl 172ms
+:: resolution report :: resolve 2386ms :: artifacts dl 192ms
         :: modules in use:
         com.google.code.findbugs#jsr305;3.0.0 from central in [default]
         commons-logging#commons-logging;1.1.3 from central in [default]
@@ -117,9 +382,7 @@ org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
         org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
         org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
         org.apache.kafka#kafka-clients;3.4.1 from central in [default]
-2026-12-06T14:35:33.121+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547933108 input=5 output=5 duration=5336.8ms {} ==========
         org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
-2026-12-06T14:35:33.139+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=3 input=0 output=0 duration=5013.6ms {'pending': 0} ==========
         org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
         org.lz4#lz4-java;1.8.0 from central in [default]
         org.slf4j#slf4j-api;2.0.7 from central in [default]
@@ -130,52 +393,16 @@ org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
         ---------------------------------------------------------------------
         |      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
         ---------------------------------------------------------------------
-:: retrieving :: org.apache.spark#spark-submit-parent-fa39d4b6-db2e-444e-91fd-ecd4eea54ed4
+:: retrieving :: org.apache.spark#spark-submit-parent-c142e3da-731b-4422-badf-3df4cb43f1d2
         confs: [default]
-2026-12-06T14:35:33.256+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=3 input=0 output=0 duration=5016.2ms {'pending': 0} ==========
-        0 artifacts copied, 14 already retrieved (0kB/69ms)
-2026-12-06T14:35:33.610+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547933588 input=None output=None duration=4989.9ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:33.746+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547933722 input=6 output=6 duration=3027.1ms {} ==========
-2026-12-06T14:35:34.059+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547934037 input=None output=None duration=5438.0ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:34.257+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547934232 input=3 output=3 duration=3536.6ms {} ==========
+        0 artifacts copied, 14 already retrieved (0kB/67ms)
+2026-12-06 14:38:44.678 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-06T14:38:44.731+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=41 input=0 output=0 duration=5001.3ms {'pending': 0} ==========
+2026-12-06T14:38:45.855+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=41 input=0 output=0 duration=5067.9ms {'pending': 0} ==========
 Setting default log level to "WARN".
 To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
-2026-12-06T14:35:37.379+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547937370 input=5 output=5 duration=3115.6ms {} ==========
-2026-12-06T14:35:37.623+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547937607 input=None output=None duration=3548.5ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:37.665+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547937640 input=1 output=1 duration=3383.3ms {} ==========
-2026-12-06T14:35:37.913+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547937893 input=None output=None duration=3831.5ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:38.172+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=4 input=1 output=1 duration=4997.0ms {'pending': 0} ==========
-2026-12-06T14:35:38.256+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547938232 input=None output=None duration=4170.8ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:38.332+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=4 input=1 output=1 duration=5039.1ms {'pending': 0} ==========
-2026-12-06T14:35:38.594+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547938574 input=4 output=4 duration=4317.6ms {} ==========
-2026-12-06T14:35:38.699+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547938676 input=None output=None duration=4613.9ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:39.216+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547939189 input=10 output=10 duration=4932.1ms {} ==========
-2026-12-06T14:35:41.269+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547941249 input=8 output=8 duration=3581.6ms {} ==========
-2026-12-06T14:35:41.612+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547941585 input=None output=None duration=2883.7ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:41.848+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547941825 input=8 output=8 duration=4159.0ms {} ==========
-2026-12-06T14:35:41.974+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547941970 input=None output=None duration=3268.3ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:42.706+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547942682 input=None output=None duration=3980.9ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:43.195+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=5 input=1 output=1 duration=5000.2ms {'pending': 0} ==========
-2026-12-06T14:35:43.304+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547943281 input=1 output=1 duration=4015.3ms {} ==========
-2026-12-06T14:35:43.465+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=5 input=0 output=0 duration=5094.9ms {'pending': 0} ==========
-2026-12-06T14:35:43.941+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547943936 input=0 output=0 duration=4670.5ms {} ==========
-2026-12-06T14:35:44.351+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547944329 input=None output=None duration=5626.9ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:44.424+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547944401 input=6 output=6 duration=2551.5ms {} ==========
-2026-12-06T14:35:45.022+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547945000 input=5 output=5 duration=3150.1ms {} ==========
-2026-12-06T14:35:45.438+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547945415 input=None output=None duration=2704.7ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:46.242+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547946221 input=None output=None duration=3510.0ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:46.835+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547946814 input=None output=None duration=4105.8ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:47.768+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547947761 input=0 output=0 duration=2739.0ms {} ==========
-2026-12-06T14:35:48.098+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547948076 input=None output=None duration=3721.7ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:48.218+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=6 input=2 output=2 duration=5001.7ms {'pending': 0} ==========
-2026-12-06T14:35:48.625+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=6 input=1 output=1 duration=5046.6ms {'pending': 0} ==========
-2026-12-06T14:35:49.191+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547949185 input=4 output=4 duration=4161.6ms {} ==========
-2026-12-06T14:35:49.617+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547949592 input=None output=None duration=2757.0ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:49.934+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547949909 input=9 output=9 duration=4885.5ms {} ==========
-2026-12-06T14:35:50.154+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547950131 input=None output=None duration=3294.8ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:50.379+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547950354 input=2 output=2 duration=5330.5ms {} ==========
-2026-12-06T14:35:50.554+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547950535 input=None output=None duration=3698.9ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:50.897+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547950892 input=10 output=10 duration=3120.5ms {} ==========
-2026-12-06T14:35:51.054+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547951032 input=None output=None duration=2932.3ms {'error': 'SSLError'} ==========
-2026-12-06T14:35:53.270+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=7 input=1 output=1 duration=5024.2ms {'pending': 0} ==========
-2026-12-06T14:35:53.700+05:30 INFO fintel_v6.audit.log ========== PRODUCER_S
+2026-12-06 14:38:49.16
