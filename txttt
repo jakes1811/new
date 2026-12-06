@@ -1,9 +1,15 @@
-cd $HOME\Desktop
+python -m venv .venv-v6
 
-git clone -b fintel-v6-local --single-branch https://github.com/Lakshminarayanan2114/Fintel.git Fintel_V6_LOCAL
+.\.venv-v6\Scripts\Activate.ps1
 
-cd Fintel_V6_LOCAL
+python --version
 
-git status
+$env:V6_EXTERNAL_INFRA="true"
 
-git branch
+Copy-Item .env.v6.example .env.v6
+
+notepad .env.v6
+
+Get-Content scripts/setup-v6.ps1
+
+Get-ChildItem -Name *requirements*
