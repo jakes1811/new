@@ -1,1 +1,1 @@
-python -c "from dotenv import load_dotenv; import os; load_dotenv('../.env.v6'); print('DATABASE_URL loaded:', bool(os.getenv('DATABASE_URL')))"
+python -c "from dotenv import load_dotenv; import os; load_dotenv('.env.v6'); print('Loaded:', bool(os.getenv('DATABASE_URL')))"
