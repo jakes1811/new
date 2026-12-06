@@ -1,1 +1,2 @@
 python -c "from dotenv import load_dotenv; import os; load_dotenv('.env.v6'); print('Loaded:', bool(os.getenv('DATABASE_URL')))"
+python -c "from dotenv import load_dotenv; import os, psycopg; load_dotenv('.env.v6'); conn=psycopg.connect(os.environ['DATABASE_URL']); print('POSTGRESQL CONNECTION SUCCESSFUL'); print('Database:', conn.info.dbname); print('User:', conn.info.user); conn.close()"
