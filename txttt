@@ -1,6 +1,181 @@
-set HADOOP_HOME=C:\hadoop
-set hadoop.home.dir=C:\hadoop
-set PATH=%PATH%;C:\hadoop\bin
-set V6_EXTERNAL_INFRA=true
-set EXTERNAL_POSTGRES=true
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\start-v6.ps1
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\start-v6.ps1
+2026-12-06T14:34:34.786+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:34:36.787+05:30 WARNING root Infrastructure not ready 1/30: NoBrokersAvailable
+2026-12-06T14:34:39.021+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:34:41.032+05:30 WARNING root Infrastructure not ready 2/30: NoBrokersAvailable
+2026-12-06T14:34:43.272+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:34:45.281+05:30 WARNING root Infrastructure not ready 3/30: NoBrokersAvailable
+2026-12-06T14:34:47.515+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:34:49.522+05:30 WARNING root Infrastructure not ready 4/30: NoBrokersAvailable
+2026-12-06T14:34:51.842+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:34:53.843+05:30 WARNING root Infrastructure not ready 5/30: NoBrokersAvailable
+2026-12-06T14:34:56.137+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:34:58.128+05:30 WARNING root Infrastructure not ready 6/30: NoBrokersAvailable
+2026-12-06T14:35:00.365+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:35:02.365+05:30 WARNING root Infrastructure not ready 7/30: NoBrokersAvailable
+2026-12-06T14:35:04.556+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:35:06.567+05:30 WARNING root Infrastructure not ready 8/30: NoBrokersAvailable
+2026-12-06T14:35:08.827+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:35:08.841+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-06T14:35:08.841+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-06T14:35:08.899+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-06T14:35:08.899+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-06T14:35:08.899+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-06T14:35:08.921+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-12-06T14:35:09.634+05:30 INFO __main__ START engine pid=21268
+2026-12-06T14:35:09.782+05:30 INFO __main__ START news pid=27140
+2026-12-06T14:35:09.928+05:30 INFO __main__ START stock pid=6708
+2026-12-06T14:35:10.075+05:30 INFO __main__ START dashboard pid=9020
+2026-12-06T14:35:12.809+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:35:12.817+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-06T14:35:12.817+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-06T14:35:12.911+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-06T14:35:12.923+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-06T14:35:12.923+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-06T14:35:13.298+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-06T14:35:13.307+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-06T14:35:13.309+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-06T14:35:13.552+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-06T14:35:13.562+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-06T14:35:13.566+05:30 INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-06T14:35:15.883+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547915864 input=4 output=4 duration=2385.7ms {} ==========
+2026-12-06T14:35:15.927+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547915905 input=None output=None duration=2689.6ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:16.212+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547916195 input=7 output=7 duration=2710.0ms {} ==========
+2026-12-06T14:35:16.243+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547916224 input=None output=None duration=3006.9ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:16.532+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547916513 input=None output=None duration=3291.4ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:16.870+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547916865 input=None output=None duration=3642.1ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:16.956+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547916932 input=5 output=5 duration=3485.2ms {} ==========
+2026-12-06 14:35:17.387 Uvicorn server started on 127.0.0.1:8501
+2026-12-06T14:35:17.855+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=0 input=3 output=3 duration=5026.9ms {'pending': 0} ==========
+2026-12-06T14:35:18.058+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=0 input=1 output=1 duration=4995.1ms {'pending': 0} ==========
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+
+2026-12-06T14:35:18.253+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547918248 input=15 output=15 duration=4775.5ms {} ==========
+2026-12-06T14:35:18.997+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547918975 input=1 output=1 duration=2761.7ms {} ==========
+2026-12-06T14:35:19.208+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547919187 input=None output=None duration=2316.7ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:19.626+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547919605 input=None output=None duration=2734.5ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:19.917+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547919895 input=4 output=4 duration=3683.2ms {} ==========
+2026-12-06T14:35:19.979+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547919957 input=None output=None duration=3088.2ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:20.449+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547920423 input=None output=None duration=3555.2ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:21.835+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547921828 input=9 output=9 duration=2830.4ms {} ==========
+2026-12-06T14:35:22.851+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547922828 input=10 output=10 duration=3829.4ms {} ==========
+2026-12-06T14:35:22.904+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547922883 input=None output=None duration=2431.8ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:22.948+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=1 input=8 output=8 duration=5062.4ms {'pending': 0} ==========
+2026-12-06T14:35:23.130+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=1 input=0 output=0 duration=5061.2ms {'pending': 0} ==========
+2026-12-06T14:35:23.200+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547923181 input=7 output=7 duration=4182.1ms {} ==========
+2026-12-06T14:35:23.266+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547923240 input=None output=None duration=2790.7ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:23.504+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547923482 input=10 output=10 duration=3567.9ms {} ==========
+2026-12-06T14:35:23.556+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547923537 input=None output=None duration=3087.5ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:24.022+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547924001 input=None output=None duration=3549.4ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:26.148+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547926142 input=45 output=45 duration=4300.6ms {} ==========
+2026-12-06T14:35:26.757+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547926724 input=1 output=1 duration=3219.3ms {} ==========
+2026-12-06T14:35:27.214+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547927190 input=None output=None duration=3166.3ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:27.288+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547927266 input=21 output=21 duration=3760.5ms {} ==========
+2026-12-06T14:35:27.702+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547927696 input=None output=None duration=3673.1ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:27.769+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547927743 input=8 output=8 duration=4238.7ms {} ==========
+2026-12-06T14:35:28.024+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=2 input=4 output=4 duration=5016.4ms {'pending': 0} ==========
+2026-12-06T14:35:28.089+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547928066 input=None output=None duration=4042.0ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:28.187+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=2 input=1 output=1 duration=5012.8ms {'pending': 0} ==========
+2026-12-06T14:35:28.600+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547928577 input=None output=None duration=4552.4ms {'error': 'SSLError'} ==========
+:: loading settings :: url = jar:file:/C:/Users/2000209445/Desktop/Fintel_V6_LOCAL/.venv-v6/Lib/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+2026-12-06T14:35:30.279+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547930256 input=6 output=6 duration=2488.3ms {} ==========
+Ivy Default Cache set to: C:\Users\2000209445\.ivy2\cache
+The jars for the packages stored in: C:\Users\2000209445\.ivy2\jars
+io.delta#delta-spark_2.12 added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-fa39d4b6-db2e-444e-91fd-ecd4eea54ed4;1.0
+        confs: [default]
+2026-12-06T14:35:30.694+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547930670 input=9 output=9 duration=2898.3ms {} ==========
+        found io.delta#delta-spark_2.12;3.3.2 in central
+        found io.delta#delta-storage;3.3.2 in central
+        found org.antlr#antlr4-runtime;4.9.3 in central
+        found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+        found org.apache.kafka#kafka-clients;3.4.1 in central
+        found org.lz4#lz4-java;1.8.0 in central
+2026-12-06T14:35:32.097+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547932071 input=None output=None duration=3471.6ms {'error': 'SSLError'} ==========
+        found org.xerial.snappy#snappy-java;1.1.10.5 in central
+        found org.slf4j#slf4j-api;2.0.7 in central
+        found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+        found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+2026-12-06T14:35:32.526+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547932491 input=0 output=0 duration=4719.7ms {} ==========
+        found commons-logging#commons-logging;1.1.3 in central
+        found com.google.code.findbugs#jsr305;3.0.0 in central
+        found org.apache.commons#commons-pool2;2.11.1 in central
+2026-12-06T14:35:32.865+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547932859 input=None output=None duration=4260.0ms {'error': 'SSLError'} ==========
+:: resolution report :: resolve 2245ms :: artifacts dl 172ms
+        :: modules in use:
+        com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+        commons-logging#commons-logging;1.1.3 from central in [default]
+        io.delta#delta-spark_2.12;3.3.2 from central in [default]
+        io.delta#delta-storage;3.3.2 from central in [default]
+        org.antlr#antlr4-runtime;4.9.3 from central in [default]
+        org.apache.commons#commons-pool2;2.11.1 from central in [default]
+        org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+        org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+        org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+2026-12-06T14:35:33.121+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547933108 input=5 output=5 duration=5336.8ms {} ==========
+        org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+2026-12-06T14:35:33.139+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=3 input=0 output=0 duration=5013.6ms {'pending': 0} ==========
+        org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+        org.lz4#lz4-java;1.8.0 from central in [default]
+        org.slf4j#slf4j-api;2.0.7 from central in [default]
+        org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+        ---------------------------------------------------------------------
+        |                  |            modules            ||   artifacts   |
+        |       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+        ---------------------------------------------------------------------
+        |      default     |   14  |   0   |   0   |   0   ||   14  |   0   |
+        ---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-fa39d4b6-db2e-444e-91fd-ecd4eea54ed4
+        confs: [default]
+2026-12-06T14:35:33.256+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=3 input=0 output=0 duration=5016.2ms {'pending': 0} ==========
+        0 artifacts copied, 14 already retrieved (0kB/69ms)
+2026-12-06T14:35:33.610+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547933588 input=None output=None duration=4989.9ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:33.746+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547933722 input=6 output=6 duration=3027.1ms {} ==========
+2026-12-06T14:35:34.059+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547934037 input=None output=None duration=5438.0ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:34.257+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547934232 input=3 output=3 duration=3536.6ms {} ==========
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+2026-12-06T14:35:37.379+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547937370 input=5 output=5 duration=3115.6ms {} ==========
+2026-12-06T14:35:37.623+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547937607 input=None output=None duration=3548.5ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:37.665+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547937640 input=1 output=1 duration=3383.3ms {} ==========
+2026-12-06T14:35:37.913+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547937893 input=None output=None duration=3831.5ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:38.172+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=4 input=1 output=1 duration=4997.0ms {'pending': 0} ==========
+2026-12-06T14:35:38.256+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547938232 input=None output=None duration=4170.8ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:38.332+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=4 input=1 output=1 duration=5039.1ms {'pending': 0} ==========
+2026-12-06T14:35:38.594+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547938574 input=4 output=4 duration=4317.6ms {} ==========
+2026-12-06T14:35:38.699+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547938676 input=None output=None duration=4613.9ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:39.216+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547939189 input=10 output=10 duration=4932.1ms {} ==========
+2026-12-06T14:35:41.269+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547941249 input=8 output=8 duration=3581.6ms {} ==========
+2026-12-06T14:35:41.612+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547941585 input=None output=None duration=2883.7ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:41.848+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547941825 input=8 output=8 duration=4159.0ms {} ==========
+2026-12-06T14:35:41.974+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547941970 input=None output=None duration=3268.3ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:42.706+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547942682 input=None output=None duration=3980.9ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:43.195+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=5 input=1 output=1 duration=5000.2ms {'pending': 0} ==========
+2026-12-06T14:35:43.304+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547943281 input=1 output=1 duration=4015.3ms {} ==========
+2026-12-06T14:35:43.465+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=5 input=0 output=0 duration=5094.9ms {'pending': 0} ==========
+2026-12-06T14:35:43.941+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547943936 input=0 output=0 duration=4670.5ms {} ==========
+2026-12-06T14:35:44.351+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547944329 input=None output=None duration=5626.9ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:44.424+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547944401 input=6 output=6 duration=2551.5ms {} ==========
+2026-12-06T14:35:45.022+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547945000 input=5 output=5 duration=3150.1ms {} ==========
+2026-12-06T14:35:45.438+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547945415 input=None output=None duration=2704.7ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:46.242+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547946221 input=None output=None duration=3510.0ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:46.835+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547946814 input=None output=None duration=4105.8ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:47.768+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547947761 input=0 output=0 duration=2739.0ms {} ==========
+2026-12-06T14:35:48.098+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547948076 input=None output=None duration=3721.7ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:48.218+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=6 input=2 output=2 duration=5001.7ms {'pending': 0} ==========
+2026-12-06T14:35:48.625+05:30 INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=6 input=1 output=1 duration=5046.6ms {'pending': 0} ==========
+2026-12-06T14:35:49.191+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547949185 input=4 output=4 duration=4161.6ms {} ==========
+2026-12-06T14:35:49.617+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547949592 input=None output=None duration=2757.0ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:49.934+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547949909 input=9 output=9 duration=4885.5ms {} ==========
+2026-12-06T14:35:50.154+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547950131 input=None output=None duration=3294.8ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:50.379+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547950354 input=2 output=2 duration=5330.5ms {} ==========
+2026-12-06T14:35:50.554+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547950535 input=None output=None duration=3698.9ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:50.897+05:30 INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796547950892 input=10 output=10 duration=3120.5ms {} ==========
+2026-12-06T14:35:51.054+05:30 INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796547951032 input=None output=None duration=2932.3ms {'error': 'SSLError'} ==========
+2026-12-06T14:35:53.270+05:30 INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=7 input=1 output=1 duration=5024.2ms {'pending': 0} ==========
+2026-12-06T14:35:53.700+05:30 INFO fintel_v6.audit.log ========== PRODUCER_S
