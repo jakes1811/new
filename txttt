@@ -1,18 +1,9 @@
+cd $HOME\Desktop
 
-# 1. Configure Git to track all remote branches
-git config --replace-all remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"
+git clone -b fintel-v6-local --single-branch https://github.com/Lakshminarayanan2114/Fintel.git Fintel_V6_LOCAL
 
-# 2. Fetch all branches from GitHub
-git fetch origin
+cd Fintel_V6_LOCAL
 
-# 3. Set upstream tracking for the local branch
-git branch --set-upstream-to=origin/fintel-v6-local fintel-v6-local
-
-# 4. Verify current branch
-git branch
-
-# 5. Check synchronization status
 git status
 
-# 6. Pull latest local branch changes
-git pull
+git branch
