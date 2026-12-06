@@ -1,45 +1,4 @@
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>dir scripts
- Volume in drive C has no label.
- Volume Serial Number is 8EFC-765E
+echo %V6_EXTERNAL_INFRA%
+echo %EXTERNAL_POSTGRES%
 
- Directory of C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\scripts
-
-06-12-2026  10:18    <DIR>          .
-06-12-2026  13:04    <DIR>          ..
-06-12-2026  10:18               282 check-v5.sh
-06-12-2026  10:18               679 setup-v5.sh
-06-12-2026  10:18               870 setup-v6.ps1
-06-12-2026  10:18               518 setup-v6.sh
-06-12-2026  10:18               204 smoke-v5.sh
-06-12-2026  10:18               949 start-v5.sh
-06-12-2026  10:18               753 start-v6.ps1
-06-12-2026  10:18               543 start-v6.sh
-06-12-2026  10:18               871 status-v5.sh
-06-12-2026  10:18               877 stop-v5.sh
-              10 File(s)          6,546 bytes
-               2 Dir(s)  346,514,522,112 bytes free
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>type scripts\start-v6.ps1
-$ErrorActionPreference = 'Stop'
-Set-Location (Join-Path $PSScriptRoot '..')
-$python = (Resolve-Path '.venv-v6\Scripts\python.exe').Path
-$env:PYSPARK_PYTHON = $python
-$env:PYSPARK_DRIVER_PYTHON = $python
-$env:OMP_NUM_THREADS = '2'
-$env:MKL_NUM_THREADS = '2'
-$env:TOKENIZERS_PARALLELISM = 'false'
-# Native infrastructure is supported: set V6_EXTERNAL_INFRA=true.
-if ($env:V6_EXTERNAL_INFRA -ne 'true') {
-    if ($env:EXTERNAL_POSTGRES -eq 'true') {
-        docker compose --env-file .env.v6 -f compose.v6.yml -p fintelv6 up -d kafka
-    } else {
-        docker compose --env-file .env.v6 -f compose.v6.yml -p fintelv6 up -d
-    }
-    if ($LASTEXITCODE -ne 0) { throw 'Infrastructure startup failed' }
-}
-& $python -m fintel_v6.supervisor
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>type scripts\start-v6    
-The system cannot find the file specified.
-
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\start-v6.ps1
