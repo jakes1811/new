@@ -1,5 +1,19 @@
-(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\fintel_v6>python -c "from dotenv import load_dotenv; import os, psycopg; load_dotenv('.env.v6'); conn=psycopg.connect(os.environ['DATABASE_URL']); print('POSTGRESQL CONNECTION SUCCESSFUL'); print('Database:', conn.info.dbname); print('User:', conn.info.user); conn.close()"
+
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>python -c "from dotenv import load_dotenv; import os, psycopg; load_dotenv('.env.v6'); conn=psycopg.connect(os.environ['DATABASE_URL']); print('POSTGRESQL CONNECTION SUCCESSFUL'); print('Database:', conn.info.dbname); print('User:', conn.info.user); conn.close()"
 Traceback (most recent call last):
   File "<string>", line 1, in <module>
-  File "<frozen os>", line 685, in __getitem__
-KeyError: 'DATABASE_URL'
+  File "C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\.venv-v6\Lib\site-packages\psycopg\connection.py", line 97, in connect
+    params = cls._get_connection_params(conninfo, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\.venv-v6\Lib\site-packages\psycopg\connection.py", line 185, in _get_connection_params
+    return conninfo_to_dict(conninfo, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\.venv-v6\Lib\site-packages\psycopg\conninfo.py", line 82, in conninfo_to_dict
+    opts = _parse_conninfo(conninfo)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\Fintel_V6_LOCAL\.venv-v6\Lib\site-packages\psycopg\conninfo.py", line 103, in _parse_conninfo
+    raise e.ProgrammingError(str(ex)) from None
+psycopg.ProgrammingError: invalid connection option "DATABASE_URL"
+
+
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>
