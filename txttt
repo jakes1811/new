@@ -1,1 +1,12 @@
-python -c "from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[2]').appName('FinTelV6Test').getOrCreate(); print('SPARK INITIALIZED SUCCESSFULLY'); print('Spark version:',s.version); s.stop()"
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>where winutils.exe
+C:\hadoop\bin\winutils.exe
+
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>python -c "from pyspark.sql import SparkSession; s=SparkSession.builder.master('local[2]').appName('FinTelV6Test').getOrCreate(); print('SPARK INITIALIZED SUCCESSFULLY'); print('Spark version:',s.version); s.stop()"
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+SPARK INITIALIZED SUCCESSFULLY
+Spark version: 3.5.3
+
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>SUCCESS: The process with PID 17772 (child process of PID 21188) has been terminated.
+SUCCESS: The process with PID 21188 (child process of PID 20620) has been terminated.
+SUCCESS: The process with PID 20620 (child process of PID 25796) has been terminat
