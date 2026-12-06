@@ -1,1 +1,10 @@
-python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>python -m pip check
+No broken requirements found.
+
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>python -m compileall -q fintel_v6
+
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>python -m pytest -q tests_v6
+.......                                                              [100%]
+7 passed in 12.57s
+
+(.venv-v6) C:\Users\2000209445\Desktop\Fintel_V6_LOCAL>
